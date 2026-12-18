@@ -1,6 +1,8 @@
 # Changelog
 
-## 🚀 v2.1.0 (Unreleased)
+## 🚀 v2.1.0 (2026-12-18)
+
+A sidebar arranged freely, with a live preview, a neutral header option and a shorter path on request.
 
 ### ➕ Added
 - **A neutral header option,** in day mode, night mode or both: a grey header with the title and buttons in the theme color.
