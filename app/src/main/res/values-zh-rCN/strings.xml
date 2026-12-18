@@ -665,6 +665,13 @@
         <item>基于省电模式</item>
     </string-array>
     <string name="settings_black_night_mode">黑色夜间模式</string>
+    <string name="settings_neutral_app_bar_title">中性标题栏</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>关闭</item>
+        <item>日间模式下</item>
+        <item>夜间模式下</item>
+        <item>始终</item>
+    </string-array>
     <string name="settings_file_list_animation_title">文件列表动画</string>
     <string name="settings_double_back_to_exit_title">按两次返回键退出</string>
     <string name="settings_edge_to_edge_title">边到边显示</string>

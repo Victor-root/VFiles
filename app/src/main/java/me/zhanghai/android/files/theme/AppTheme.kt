@@ -38,7 +38,10 @@ import android.graphics.Color as AndroidColor
 class AppColors(
     val isDark: Boolean,
     val appBarContainer: Color,
-    val onAppBar: Color
+    val onAppBar: Color,
+    /** The theme color as in the app bar unless it's neutral, for what stands out the most. */
+    val accent: Color,
+    val onAccent: Color
 )
 
 val LocalAppColors = staticCompositionLocalOf<AppColors> { error("No AppColors provided") }
@@ -104,6 +107,7 @@ fun AppTheme(content: @Composable () -> Unit) {
     val nightMode by Settings.NIGHT_MODE.flow.collectAsState()
     val themeColor by Settings.THEME_COLOR.flow.collectAsState()
     val isBlackNightMode by Settings.BLACK_NIGHT_MODE.flow.collectAsState()
+    val neutralAppBar by Settings.NEUTRAL_APP_BAR.flow.collectAsState()
     val isEdgeToEdge by Settings.EDGE_TO_EDGE.flow.collectAsState()
     val isDark = nightMode.isNightModeActive()
     val baseContext = LocalContext.current
@@ -116,14 +120,23 @@ fun AppTheme(content: @Composable () -> Unit) {
         remember(context, themeColor, isDark, isBlackNightMode, wallpaperColorsVersion) {
             appColorScheme(context, themeColor, isDark, isBlackNightMode)
         }
-    // The app bar keeps the theme color of light mode in dark mode too.
-    val appColors = remember(context, themeColor, colorScheme, isDark) {
+    // The app bar keeps the theme color of light mode in dark mode too, unless it's neutral, with
+    // the theme color of the current mode for its content.
+    val appColors = remember(context, themeColor, colorScheme, isDark, neutralAppBar) {
         val lightColorScheme = if (isDark) {
             appColorScheme(context, themeColor, isDark = false, isBlack = false)
         } else {
             colorScheme
         }
-        AppColors(isDark, lightColorScheme.primary, lightColorScheme.onPrimary)
+        val accent = lightColorScheme.primary
+        val onAccent = lightColorScheme.onPrimary
+        if (neutralAppBar.appliesTo(isDark)) {
+            val container = colorScheme.surfaceContainer
+            val onContainer = colorScheme.primary.readableOn(container)
+            AppColors(isDark, container, onContainer, accent, onAccent)
+        } else {
+            AppColors(isDark, accent, onAccent, accent, onAccent)
+        }
     }
     val statusBarBackgrounds = remember { mutableStateListOf<Color>() }
     val navigationBarBackgrounds = remember { mutableStateListOf<Color>() }

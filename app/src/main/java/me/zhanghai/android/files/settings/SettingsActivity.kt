@@ -38,6 +38,7 @@ import me.zhanghai.android.files.filelist.OpenApkDefaultAction
 import me.zhanghai.android.files.navigation.StandardDirectories
 import me.zhanghai.android.files.provider.root.RootStrategy
 import me.zhanghai.android.files.storage.StorageListDestination
+import me.zhanghai.android.files.theme.NeutralAppBar
 import me.zhanghai.android.files.theme.custom.LauncherIconPreferences
 import me.zhanghai.android.files.theme.custom.ThemeColorPreference
 import me.zhanghai.android.files.theme.night.NightMode
@@ -81,6 +82,7 @@ private fun SettingsScreen() {
                 Settings.BLACK_NIGHT_MODE, stringResource(R.string.settings_black_night_mode),
                 icon = painterResource(R.drawable.dark_mode_icon_white_24dp)
             )
+            NeutralAppBarPreference()
             SettingSwitchPreference(
                 Settings.FILE_LIST_ANIMATION,
                 stringResource(R.string.settings_file_list_animation_title),
@@ -147,6 +149,20 @@ private fun NightModePreference() {
         entryLabel = { entries[it.ordinal] },
         value = nightMode,
         onValueChange = { Settings.NIGHT_MODE.putValue(it) }
+    )
+}
+
+@Composable
+private fun NeutralAppBarPreference() {
+    val neutralAppBar by Settings.NEUTRAL_APP_BAR.flow.collectAsState()
+    val entries = stringArrayResource(R.array.settings_neutral_app_bar_entries)
+    BottomSheetListPreference(
+        title = stringResource(R.string.settings_neutral_app_bar_title),
+        icon = painterResource(R.drawable.app_bar_icon_white_24dp),
+        entries = NeutralAppBar.entries,
+        entryLabel = { entries[it.ordinal] },
+        value = neutralAppBar,
+        onValueChange = { Settings.NEUTRAL_APP_BAR.putValue(it) }
     )
 }
 

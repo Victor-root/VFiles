@@ -769,6 +769,13 @@
         <item>מבוסס על שמירת הסוללה</item>
     </string-array>
     <string name="settings_black_night_mode">מצב לילה שחור</string>
+    <string name="settings_neutral_app_bar_title">כותרת ניטרלית</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>כבוי</item>
+        <item>במצב יום</item>
+        <item>במצב לילה</item>
+        <item>תמיד</item>
+    </string-array>
     <string name="settings_file_list_animation_title">אנימציית רשימת קבצים</string>
     <string name="settings_double_back_to_exit_title">יש ללחוץ פעמיים על חזרה כדי לצאת</string>
     <string name="settings_edge_to_edge_title">תצוגה מקצה לקצה</string>

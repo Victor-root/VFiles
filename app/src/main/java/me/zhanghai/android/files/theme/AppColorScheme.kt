@@ -17,6 +17,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.toArgb
 import androidx.core.content.ContextCompat
+import com.materialkolor.contrast.Contrast
 import com.materialkolor.dynamiccolor.DynamicScheme
 import com.materialkolor.hct.Hct
 import com.materialkolor.scheme.SchemeContent
@@ -50,6 +51,21 @@ fun appColorScheme(
 fun Context.appBarThemeColor(): Int =
     appColorScheme(this, Settings.THEME_COLOR.value, isDark = false, isBlack = false)
         .primary.toArgb()
+
+/** This color, darkened or lightened only as much as needed to be readable on [background]. */
+fun Color.readableOn(background: Color): Color {
+    val backgroundTone = Hct.fromInt(background.toArgb()).tone
+    val hct = Hct.fromInt(toArgb())
+    if (Contrast.ratioOfTones(hct.tone, backgroundTone) >= Contrast.RATIO_45) {
+        return this
+    }
+    val tone = if (backgroundTone > 50) {
+        Contrast.darkerUnsafe(backgroundTone, Contrast.RATIO_45)
+    } else {
+        Contrast.lighterUnsafe(backgroundTone, Contrast.RATIO_45)
+    }
+    return Color(Hct.from(hct.hue, hct.chroma, tone).toInt())
+}
 
 // Backgrounds, surfaces and text are white, black and greys, instead of tinted with the theme
 // color, which is kept for the app bar and the controls.

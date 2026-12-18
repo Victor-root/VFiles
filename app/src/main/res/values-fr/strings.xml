@@ -748,6 +748,13 @@
         <item>Basé sur l’économiseur de batterie</item>
     </string-array>
     <string name="settings_black_night_mode">Mode nuit noire</string>
+    <string name="settings_neutral_app_bar_title">En-tête neutre</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Désactivé</item>
+        <item>En mode jour</item>
+        <item>En mode nuit</item>
+        <item>Toujours</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animation de liste de fichiers</string>
     <string name="settings_double_back_to_exit_title">Appuyer deux fois sur retour pour quitter</string>
     <string name="settings_edge_to_edge_title">Affichage bord à bord</string>

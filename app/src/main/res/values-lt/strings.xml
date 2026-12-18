@@ -767,6 +767,13 @@
         <item>Pagal akumuliatoriaus taupymą</item>
     </string-array>
     <string name="settings_black_night_mode">Juodos nakties režimas</string>
+    <string name="settings_neutral_app_bar_title">Neutrali antraštė</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Išjungta</item>
+        <item>Dienos režimu</item>
+        <item>Nakties režimu</item>
+        <item>Visada</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Failų sąrašo animacija</string>
     <string name="settings_double_back_to_exit_title">Paspausti „Atgal“ du kartus, kad išeitumėte</string>
     <string name="settings_edge_to_edge_title">Rodymas per visą ekraną</string>

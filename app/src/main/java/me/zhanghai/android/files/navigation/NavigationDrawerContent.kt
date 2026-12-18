@@ -226,7 +226,7 @@ private fun NavigationItemRow(
     val colorScheme = MaterialTheme.colorScheme
     val appColors = LocalAppColors.current
     val contentColor = when {
-        isChecked -> appColors.onAppBar
+        isChecked -> appColors.onAccent
         item.isHeader -> colorScheme.onSurfaceVariant
         else -> colorScheme.onSurface
     }
@@ -247,8 +247,8 @@ private fun NavigationItemRow(
                 }
             ),
         shape = CircleShape,
-        // The current item has the color of the app bar.
-        color = if (isChecked) appColors.appBarContainer else Color.Transparent,
+        // The current item has the accent color.
+        color = if (isChecked) appColors.accent else Color.Transparent,
         contentColor = contentColor
     ) {
         Row(
@@ -265,9 +265,9 @@ private fun NavigationItemRow(
                 painter = painterResource(item.iconRes),
                 contentDescription = null,
                 modifier = Modifier.size(24.dp),
-                // On the app bar color, the icon takes the variant for its background.
+                // On the accent color, the icon takes the variant for its background.
                 tint = item.iconColor?.getColor(
-                    if (isChecked) appColors.onAppBar.luminance() > 0.5f else appColors.isDark
+                    if (isChecked) appColors.onAccent.luminance() > 0.5f else appColors.isDark
                 )
                     ?: if (isChecked) contentColor else colorScheme.onSurfaceVariant
             )

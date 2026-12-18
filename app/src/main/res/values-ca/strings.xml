@@ -699,6 +699,13 @@
         <item>Basat en l\'estalvi de bateria</item>
     </string-array>
     <string name="settings_black_night_mode">Mode nocturn negre</string>
+    <string name="settings_neutral_app_bar_title">Capçalera neutra</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Desactivat</item>
+        <item>En mode de dia</item>
+        <item>En mode nocturn</item>
+        <item>Sempre</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animació de la llista de fitxers</string>
     <string name="settings_double_back_to_exit_title">Prem Enrere dues vegades per sortir</string>
     <string name="settings_edge_to_edge_title">Pantalla de vora a vora</string>

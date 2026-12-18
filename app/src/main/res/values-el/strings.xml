@@ -699,6 +699,13 @@
         <item>Βάσει εξοικονόμησης μπαταρίας</item>
     </string-array>
     <string name="settings_black_night_mode">Μαύρη νυχτερινή λειτουργία</string>
+    <string name="settings_neutral_app_bar_title">Ουδέτερη κεφαλίδα</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Ανενεργό</item>
+        <item>Σε λειτουργία ημέρας</item>
+        <item>Σε νυχτερινή λειτουργία</item>
+        <item>Πάντα</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Κινούμενη εικόνα λίστας αρχείων</string>
     <string name="settings_double_back_to_exit_title">Πατήστε Πίσω δύο φορές για έξοδο</string>
     <string name="settings_edge_to_edge_title">Προβολή από άκρη σε άκρη</string>

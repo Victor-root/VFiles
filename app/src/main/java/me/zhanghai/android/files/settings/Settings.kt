@@ -21,6 +21,7 @@ import me.zhanghai.android.files.storage.FileSystemRoot
 import me.zhanghai.android.files.storage.PrimaryStorageVolume
 import me.zhanghai.android.files.storage.Storage
 import me.zhanghai.android.files.storage.StorageVolumeCustomization
+import me.zhanghai.android.files.theme.NeutralAppBar
 import me.zhanghai.android.files.theme.custom.ThemeColor
 import me.zhanghai.android.files.theme.night.NightMode
 
@@ -132,6 +133,12 @@ object Settings {
     val BLACK_NIGHT_MODE: Setting<Boolean> =
         BooleanSetting(
             R.string.pref_key_black_night_mode, R.bool.pref_default_value_black_night_mode
+        )
+
+    val NEUTRAL_APP_BAR: Setting<NeutralAppBar> =
+        EnumSetting(
+            R.string.pref_key_neutral_app_bar, R.string.pref_default_value_neutral_app_bar,
+            NeutralAppBar::class.java
         )
 
     val FILE_LIST_ANIMATION: Setting<Boolean> =

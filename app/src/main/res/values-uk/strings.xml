@@ -771,6 +771,13 @@
         <item>На основі режиму економії батареї</item>
     </string-array>
     <string name="settings_black_night_mode">Чорний нічний режим</string>
+    <string name="settings_neutral_app_bar_title">Нейтральна шапка</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Вимкнено</item>
+        <item>У денному режимі</item>
+        <item>У нічному режимі</item>
+        <item>Завжди</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Анімація списку файлів</string>
     <string name="settings_double_back_to_exit_title">Вихід подвійним натисканням «Назад»</string>
     <string name="settings_edge_to_edge_title">Відображення від краю до краю</string>

@@ -699,6 +699,13 @@
         <item>Basert på batterisparing</item>
     </string-array>
     <string name="settings_black_night_mode">Svart nattmodus</string>
+    <string name="settings_neutral_app_bar_title">Nøytral topplinje</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Av</item>
+        <item>I dagmodus</item>
+        <item>I nattmodus</item>
+        <item>Alltid</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animér fillisten</string>
     <string name="settings_double_back_to_exit_title">Trykk tilbake to ganger for å avslutte</string>
     <string name="settings_edge_to_edge_title">Kant-til-kant-visning</string>

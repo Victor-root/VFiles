@@ -641,6 +641,13 @@
         <item>Virransäästöön perustue</item>
     </string-array>
     <string name="settings_black_night_mode">Musta yöteema</string>
+    <string name="settings_neutral_app_bar_title">Neutraali yläpalkki</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Pois</item>
+        <item>Päivätilassa</item>
+        <item>Yötilassa</item>
+        <item>Aina</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Tiedostolistan anmiaatioita</string>
     <string name="settings_double_back_to_exit_title">Poistu painamalla takaisin kahdesti</string>
     <string name="settings_edge_to_edge_title">Reunasta reunaan -näkymä</string>

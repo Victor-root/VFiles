@@ -664,6 +664,13 @@
         <item>배터리 절약 모드 사용 시</item>
     </string-array>
     <string name="settings_black_night_mode">다크 모드에 검정색 사용</string>
+    <string name="settings_neutral_app_bar_title">중립 헤더</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>사용 안함</item>
+        <item>주간 모드에서</item>
+        <item>야간 모드에서</item>
+        <item>항상</item>
+    </string-array>
     <string name="settings_file_list_animation_title">파일 목록 애니메이션</string>
     <string name="settings_double_back_to_exit_title">뒤로를 두 번 눌러 종료</string>
     <string name="settings_edge_to_edge_title">엣지 투 엣지 화면</string>

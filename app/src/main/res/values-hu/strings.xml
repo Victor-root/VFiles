@@ -695,6 +695,13 @@
         <item>Akkumulátortöltöttség alapján</item>
     </string-array>
     <string name="settings_black_night_mode">Fekete éjszakai mód</string>
+    <string name="settings_neutral_app_bar_title">Semleges fejléc</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Ki</item>
+        <item>Nappali módban</item>
+        <item>Éjszakai módban</item>
+        <item>Mindig</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Fájllista animáció</string>
     <string name="settings_double_back_to_exit_title">Kilépés a Vissza gomb kétszeri megnyomásával</string>
     <string name="settings_edge_to_edge_title">Teljes képernyős megjelenítés</string>

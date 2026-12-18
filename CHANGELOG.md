@@ -3,6 +3,7 @@
 ## 🚀 v2.1.0 (Unreleased)
 
 ### ➕ Added
+- **A neutral header option,** in day mode, night mode or both: a grey header with the title and buttons in the theme color.
 - **An option to show only the path to the current folder,** without the subfolders left by going up.
 
 ## 🚀 v2.0.0 (2026-11-21)

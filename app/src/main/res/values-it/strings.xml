@@ -734,6 +734,13 @@
         <item>A seconda del risparmio energetico</item>
     </string-array>
     <string name="settings_black_night_mode">Modalità notte nera</string>
+    <string name="settings_neutral_app_bar_title">Intestazione neutra</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Disattivata</item>
+        <item>In modalità giorno</item>
+        <item>In modalità notte</item>
+        <item>Sempre</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animazione elenco file</string>
     <string name="settings_double_back_to_exit_title">Premi Indietro due volte per uscire</string>
     <string name="settings_edge_to_edge_title">Visualizzazione edge-to-edge</string>

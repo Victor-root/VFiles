@@ -699,6 +699,13 @@
         <item>Според пестенето на батерия</item>
     </string-array>
     <string name="settings_black_night_mode">Тъмен нощен режим</string>
+    <string name="settings_neutral_app_bar_title">Неутрална заглавна лента</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Изключено</item>
+        <item>В дневен режим</item>
+        <item>В нощен режим</item>
+        <item>Винаги</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Анимиране на списъка на файлове</string>
     <string name="settings_double_back_to_exit_title">Двукратно натискане на „Назад“ за изход</string>
     <string name="settings_edge_to_edge_title">Показване от край до край</string>

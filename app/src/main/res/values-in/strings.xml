@@ -663,6 +663,13 @@
         <item>Berdasarkan penghemat baterai</item>
     </string-array>
     <string name="settings_black_night_mode">Mode super hitam</string>
+    <string name="settings_neutral_app_bar_title">Header netral</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Nonaktif</item>
+        <item>Dalam mode siang</item>
+        <item>Dalam mode malam</item>
+        <item>Selalu</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animasi daftar berkas</string>
     <string name="settings_double_back_to_exit_title">Tekan kembali dua kali untuk keluar</string>
     <string name="settings_edge_to_edge_title">Tampilan layar penuh</string>

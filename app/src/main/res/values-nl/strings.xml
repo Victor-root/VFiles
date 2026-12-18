@@ -699,6 +699,13 @@
         <item>Ingesteld door batterijbesparing</item>
     </string-array>
     <string name="settings_black_night_mode">Nachtmodus</string>
+    <string name="settings_neutral_app_bar_title">Neutrale kopbalk</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Uit</item>
+        <item>In dagmodus</item>
+        <item>In nachtmodus</item>
+        <item>Altijd</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animatie tonen in bestandslijst</string>
     <string name="settings_double_back_to_exit_title">Twee keer op Terug drukken om af te sluiten</string>
     <string name="settings_edge_to_edge_title">Schermvullende weergave</string>

@@ -839,6 +839,13 @@
         <item>يعتمد على وضع توفير الطاقة</item>
     </string-array>
     <string name="settings_black_night_mode">الوضع الليلي الأسود</string>
+    <string name="settings_neutral_app_bar_title">رأس محايد</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>معطّل</item>
+        <item>في الوضع النهاري</item>
+        <item>في الوضع الليلي</item>
+        <item>دائمًا</item>
+    </string-array>
     <string name="settings_file_list_animation_title">التأثيرات المتحركة لقائمة الملفات</string>
     <string name="settings_double_back_to_exit_title">اضغط رجوع مرتين للخروج</string>
     <string name="settings_edge_to_edge_title">العرض من الحافة إلى الحافة</string>

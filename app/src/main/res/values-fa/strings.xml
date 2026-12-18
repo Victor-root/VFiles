@@ -697,6 +697,13 @@
         <item>بر پایهٔ محافظ باتری</item>
     </string-array>
     <string name="settings_black_night_mode">حالت شب تاریک</string>
+    <string name="settings_neutral_app_bar_title">سرصفحهٔ خنثی</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>خاموش</item>
+        <item>در حالت روز</item>
+        <item>در حالت شب</item>
+        <item>همیشه</item>
+    </string-array>
     <string name="settings_file_list_animation_title">پویانمایی فهرست پرونده‌ها</string>
     <string name="settings_double_back_to_exit_title">برای خروج، دو بار دکمهٔ بازگشت را بزنید</string>
     <string name="settings_edge_to_edge_title">نمایش لبه‌به‌لبه</string>

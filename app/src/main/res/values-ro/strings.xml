@@ -733,6 +733,13 @@
         <item>În funcție de economizorul de baterie</item>
     </string-array>
     <string name="settings_black_night_mode">Mod de noapte negru</string>
+    <string name="settings_neutral_app_bar_title">Antet neutru</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Dezactivat</item>
+        <item>În modul de zi</item>
+        <item>În modul de noapte</item>
+        <item>Întotdeauna</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animații liste fișiere</string>
     <string name="settings_double_back_to_exit_title">Apasă de două ori înapoi pentru a ieși</string>
     <string name="settings_edge_to_edge_title">Afișare pe tot ecranul</string>

@@ -701,6 +701,13 @@
         <item>Byggt á rafhlöðusparnaði</item>
     </string-array>
     <string name="settings_black_night_mode">Svartur næturhamur</string>
+    <string name="settings_neutral_app_bar_title">Hlutlaus haus</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Af</item>
+        <item>Í dagsham</item>
+        <item>Í næturham</item>
+        <item>Alltaf</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Hreyfa skráalista</string>
     <string name="settings_double_back_to_exit_title">Ýta tvisvar á Til baka til að hætta</string>
     <string name="settings_edge_to_edge_title">Birting út að jöðrum</string>

@@ -769,6 +769,13 @@
         <item>W oparciu o oszczędzanie baterii</item>
     </string-array>
     <string name="settings_black_night_mode">Czarny motyw ciemny</string>
+    <string name="settings_neutral_app_bar_title">Neutralny nagłówek</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Wyłączony</item>
+        <item>W trybie dziennym</item>
+        <item>W trybie nocnym</item>
+        <item>Zawsze</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animacja listy plików</string>
     <string name="settings_double_back_to_exit_title">Naciśnij dwukrotnie Wstecz, aby wyjść</string>
     <string name="settings_edge_to_edge_title">Wyświetlanie od krawędzi do krawędzi</string>

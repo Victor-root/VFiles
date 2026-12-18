@@ -771,6 +771,13 @@
         <item>На основе энергосберегающего режима</item>
     </string-array>
     <string name="settings_black_night_mode">Ночная тема</string>
+    <string name="settings_neutral_app_bar_title">Нейтральная шапка</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Выключено</item>
+        <item>В дневном режиме</item>
+        <item>В ночном режиме</item>
+        <item>Всегда</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Анимация списка файлов</string>
     <string name="settings_double_back_to_exit_title">Выход двойным нажатием «Назад»</string>
     <string name="settings_edge_to_edge_title">Отображение от края до края</string>

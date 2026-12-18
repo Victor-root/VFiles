@@ -695,6 +695,13 @@
         <item>Pil tasarrufuna göre</item>
     </string-array>
     <string name="settings_black_night_mode">Siyah gece modu</string>
+    <string name="settings_neutral_app_bar_title">Nötr başlık</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Kapalı</item>
+        <item>Gündüz modunda</item>
+        <item>Gece modunda</item>
+        <item>Her zaman</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Dosya listesi animasyonu</string>
     <string name="settings_double_back_to_exit_title">Çıkmak için geri tuşuna iki kez basın</string>
     <string name="settings_edge_to_edge_title">Kenardan kenara ekran</string>

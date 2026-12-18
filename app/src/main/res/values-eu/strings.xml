@@ -642,6 +642,13 @@
         <item>Bateria aurrezlearen arabera</item>
     </string-array>
     <string name="settings_black_night_mode">Gauerako modu beltza</string>
+    <string name="settings_neutral_app_bar_title">Goiburu neutroa</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Desaktibatuta</item>
+        <item>Egun moduan</item>
+        <item>Gau moduan</item>
+        <item>Beti</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Fitxategien zerrendaren animazioa</string>
     <string name="settings_double_back_to_exit_title">Sakatu atzera bi aldiz irteteko</string>
     <string name="settings_edge_to_edge_title">Ertzetik ertzerako pantaila</string>

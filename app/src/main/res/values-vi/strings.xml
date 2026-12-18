@@ -660,6 +660,13 @@
         <item>Dựa theo chế độ tiết kiệm pin</item>
     </string-array>
     <string name="settings_black_night_mode">Chế độ ban đêm đen</string>
+    <string name="settings_neutral_app_bar_title">Thanh tiêu đề trung tính</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Tắt</item>
+        <item>Ở chế độ ban ngày</item>
+        <item>Ở chế độ ban đêm</item>
+        <item>Luôn luôn</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Hoạt ảnh danh sách tệp</string>
     <string name="settings_double_back_to_exit_title">Nhấn quay lại hai lần để thoát</string>
     <string name="settings_edge_to_edge_title">Hiển thị tràn viền</string>

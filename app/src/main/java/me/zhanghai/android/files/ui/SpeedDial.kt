@@ -152,12 +152,12 @@ private fun SpeedDialActionItem(action: SpeedDialAction, onClick: () -> Unit) {
                 style = MaterialTheme.typography.labelLarge
             )
         }
-        // In the colors of the app bar, which stand out more than the secondary ones.
+        // In the accent colors, which stand out more than the secondary ones.
         val appColors = LocalAppColors.current
         SmallFloatingActionButton(
             onClick = onClick,
-            containerColor = appColors.appBarContainer,
-            contentColor = appColors.onAppBar
+            containerColor = appColors.accent,
+            contentColor = appColors.onAccent
         ) {
             Icon(painter = painterResource(action.iconRes), contentDescription = null)
         }

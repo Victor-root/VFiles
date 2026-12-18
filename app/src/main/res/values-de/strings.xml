@@ -699,6 +699,13 @@
         <item>Basierend auf dem Batteriesparmodus</item>
     </string-array>
     <string name="settings_black_night_mode">Schwarzer Nachtmodus</string>
+    <string name="settings_neutral_app_bar_title">Neutrale Kopfleiste</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Aus</item>
+        <item>Im Tagmodus</item>
+        <item>Im Nachtmodus</item>
+        <item>Immer</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Dateiliste animieren</string>
     <string name="settings_double_back_to_exit_title">Zum Beenden zweimal „Zurück“ drücken</string>
     <string name="settings_edge_to_edge_title">Randlose Anzeige</string>

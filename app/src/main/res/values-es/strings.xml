@@ -734,6 +734,13 @@
         <item>En base al ahorro de batería</item>
     </string-array>
     <string name="settings_black_night_mode">Usar negro puro</string>
+    <string name="settings_neutral_app_bar_title">Encabezado neutro</string>
+    <string-array name="settings_neutral_app_bar_entries">
+        <item>Desactivado</item>
+        <item>En modo día</item>
+        <item>En modo noche</item>
+        <item>Siempre</item>
+    </string-array>
     <string name="settings_file_list_animation_title">Animación en la lista de archivos</string>
     <string name="settings_double_back_to_exit_title">Pulsar Atrás dos veces para salir</string>
     <string name="settings_edge_to_edge_title">Pantalla de borde a borde</string>
