@@ -474,8 +474,6 @@
     <string name="file_properties_checksum_compare_no_match">Aucune somme de contrôle correspondante trouvée</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Stockage interne</string>
-    <string name="storage_list_title">Support de stockage</string>
-    <string name="storage_list_empty">Pas de support de stockage</string>
     <string name="storage_add_storage_title">Ajouter un support de stockage</string>
     <string name="storage_add_storage_document_tree">Support de stockage externe</string>
     <string name="storage_add_storage_ftp_server">Serveur FTP</string>
@@ -770,12 +768,13 @@
     </string-array>
     <string name="settings_behavior_title">Comportement</string>
     <string name="settings_default_directory_title">Dossier par défaut</string>
-    <string name="settings_standard_directories_title">Dossiers standard</string>
     <string name="settings_standard_directory_gallery_summary">Photos et vidéos de l\'appareil</string>
     <string name="settings_standard_directory_music_summary">Morceaux de l\'appareil</string>
-    <string name="settings_standard_directories_summary_empty">Aucuns dossiers standard activés</string>
     <string name="settings_bookmark_directories_title">Dossiers de marque-pages</string>
     <string name="settings_bookmark_directories_summary_empty">Pas de dossiers de marque-pages</string>
+    <string name="settings_sidebar_title">Barre latérale</string>
+    <string name="settings_sidebar_summary_empty">Rien n\'est affiché</string>
+    <string name="settings_sidebar_preview">Aperçu</string>
     <string name="file_job_progress_title">Opérations en cours</string>
     <string name="settings_default_apps_title">Applications par défaut</string>
     <string name="settings_default_apps_summary">Choisir l\'app qui ouvre chaque type de fichier</string>

@@ -504,8 +504,6 @@
     <string name="file_properties_checksum_compare_no_match">Відповідної контрольної суми не знайдено</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Внутрішня пам\'ять</string>
-    <string name="storage_list_title">Сховище</string>
-    <string name="storage_list_empty">Нема сховища</string>
     <string name="storage_add_storage_title">Додати сховище</string>
     <string name="storage_add_storage_document_tree">Зовнішнє сховище</string>
     <string name="storage_add_storage_ftp_server">FTP-сервер</string>
@@ -793,12 +791,13 @@
     </string-array>
     <string name="settings_behavior_title">Поведінка</string>
     <string name="settings_default_directory_title">Типова тека</string>
-    <string name="settings_standard_directories_title">Стандартні теки</string>
-    <string name="settings_standard_directories_summary_empty">Нема ввімкнених стандартних тек</string>
     <string name="settings_standard_directory_gallery_summary">Фото та відео на пристрої</string>
     <string name="settings_standard_directory_music_summary">Треки на пристрої</string>
     <string name="settings_bookmark_directories_title">Теки закладок</string>
     <string name="settings_bookmark_directories_summary_empty">Нема тек закладок</string>
+    <string name="settings_sidebar_title">Бічна панель</string>
+    <string name="settings_sidebar_summary_empty">Нічого не показано</string>
+    <string name="settings_sidebar_preview">Попередній перегляд</string>
     <string name="settings_root_strategy_title">Режим доступу root або Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">У вас запущена %1$,d файлова операція, і зміна режиму root доступу зараз може призвести до неочікуваної помилки. Ви впевнені, що хочете змінити його зараз?</item>

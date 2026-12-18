@@ -35,9 +35,8 @@ import me.zhanghai.android.files.app.Destination
 import me.zhanghai.android.files.app.LocalNavigator
 import me.zhanghai.android.files.filejob.FileJobService
 import me.zhanghai.android.files.filelist.OpenApkDefaultAction
-import me.zhanghai.android.files.navigation.StandardDirectories
+import me.zhanghai.android.files.navigation.SidebarEntries
 import me.zhanghai.android.files.provider.root.RootStrategy
-import me.zhanghai.android.files.storage.StorageListDestination
 import me.zhanghai.android.files.theme.NeutralAppBar
 import me.zhanghai.android.files.theme.custom.LauncherIconPreferences
 import me.zhanghai.android.files.theme.custom.ThemeColorPreference
@@ -111,8 +110,7 @@ private fun SettingsScreen() {
                 stringResource(R.string.settings_double_back_to_exit_title),
                 icon = painterResource(R.drawable.arrow_back_icon_white_24dp)
             )
-            StoragesPreference()
-            StandardDirectoriesPreference()
+            SidebarPreference()
             BookmarkDirectoriesPreference()
             DefaultAppsPreference()
             SystemFilePickerPreference()
@@ -187,33 +185,19 @@ private fun FileNameEllipsizePreference() {
 }
 
 @Composable
-private fun StoragesPreference() {
+private fun SidebarPreference() {
     val context = LocalContext.current
     val navigator = LocalNavigator.current
-    val storages by Settings.STORAGES.flow.collectAsState()
-    val names = storages.filter { it.isVisible }.map { it.getName(context) }
+    val sidebarEntries by SidebarEntries.flow.collectAsState()
+    val names = remember(sidebarEntries, context) {
+        sidebarEntries.filter { it.isShown }.map { it.getName(context) }
+    }
     Preference(
-        title = stringResource(R.string.settings_storages_title),
-        icon = painterResource(R.drawable.sd_card_icon_white_24dp),
-        summary = names.formatListOr(stringResource(R.string.settings_storages_summary_empty)),
+        title = stringResource(R.string.settings_sidebar_title),
+        icon = painterResource(R.drawable.sidebar_icon_white_24dp),
+        summary = names.formatListOr(stringResource(R.string.settings_sidebar_summary_empty)),
         summaryMaxLines = 2,
-        onClick = { navigator.navigate(StorageListDestination) }
-    )
-}
-
-@Composable
-private fun StandardDirectoriesPreference() {
-    val context = LocalContext.current
-    val navigator = LocalNavigator.current
-    val standardDirectories by StandardDirectories.flow.collectAsState()
-    val titles = standardDirectories.filter { it.isEnabled }.map { it.getTitle(context) }
-    Preference(
-        title = stringResource(R.string.settings_standard_directories_title),
-        icon = painterResource(R.drawable.folder_icon_control_normal_24dp),
-        summary = titles.formatListOr(
-            stringResource(R.string.settings_standard_directories_summary_empty)
-        ),
-        onClick = { navigator.navigate(StandardDirectoryListDestination) }
+        onClick = { navigator.navigate(SidebarDestination) }
     )
 }
 

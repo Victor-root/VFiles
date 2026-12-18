@@ -440,8 +440,6 @@
     <string name="file_properties_checksum_compare_no_match">Няма съвпадаща контролна сума</string>
     <string name="storage_file_system_root_title">Коренова папка</string>
     <string name="storage_internal_storage">Вътрешна памет</string>
-    <string name="storage_list_title">Хранилище</string>
-    <string name="storage_list_empty">Няма хранилища</string>
     <string name="storage_add_storage_title">Добавяне на хранилище</string>
     <string name="storage_add_storage_document_tree">Външно хранилище</string>
     <string name="storage_add_storage_ftp_server">Сървър за FTP</string>
@@ -721,12 +719,13 @@
     </string-array>
     <string name="settings_behavior_title">Поведение</string>
     <string name="settings_default_directory_title">Папка по подразбиране</string>
-    <string name="settings_standard_directories_title">Стандартни папки</string>
-    <string name="settings_standard_directories_summary_empty">Няма стандартни папки</string>
     <string name="settings_standard_directory_gallery_summary">Снимки и видеоклипове на устройството</string>
     <string name="settings_standard_directory_music_summary">Песни на устройството</string>
     <string name="settings_bookmark_directories_title">Отметнати папки</string>
     <string name="settings_bookmark_directories_summary_empty">Няма отметнати папки</string>
+    <string name="settings_sidebar_title">Странична лента</string>
+    <string name="settings_sidebar_summary_empty">Нищо не се показва</string>
+    <string name="settings_sidebar_preview">Преглед</string>
     <string name="settings_root_strategy_title">Достъп от суперпотребителя или Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">В момента се извършва действие с %1$,d файл и промяната на режима за достъп до правата на суперпотребителя може да доведе до неочаквана грешка. Сигурни ли сте, че желаете да промените режима сега?</item>

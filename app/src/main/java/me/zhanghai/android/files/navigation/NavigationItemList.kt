@@ -13,8 +13,7 @@ import me.zhanghai.android.files.util.derivedStateFlow
 /** The items of the navigation drawer. */
 object NavigationItemList {
     val flow: StateFlow<List<NavigationItem?>> = derivedStateFlow(
-        Settings.STORAGES.flow, StorageVolumeList.flow, StandardDirectories.flow,
-        Settings.BOOKMARK_DIRECTORIES.flow,
+        SidebarEntries.flow, StorageVolumeList.flow, Settings.BOOKMARK_DIRECTORIES.flow,
         // Refresh so a removable volume's custom name / icon updates as soon as it's edited.
         Settings.STORAGE_VOLUME_CUSTOMIZATIONS.flow
     ) { navigationItems }

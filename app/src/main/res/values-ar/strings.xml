@@ -564,8 +564,6 @@
     <string name="file_properties_checksum_compare_no_match">لم يتم العثور على المجموع الاختباري المطابق</string>
     <string name="storage_file_system_root_title">الروت</string>
     <string name="storage_internal_storage">التخزين الداخلي</string>
-    <string name="storage_list_title">وحدة تخزين</string>
-    <string name="storage_list_empty">لا توجد وحدة تخزين</string>
     <string name="storage_add_storage_title">إضافة وحدة تخزين</string>
     <string name="storage_add_storage_document_tree">وحدة التخزين الخارجية</string>
     <string name="storage_add_storage_ftp_server">خادم FTP </string>
@@ -861,12 +859,13 @@
     </string-array>
     <string name="settings_behavior_title">السلوك</string>
     <string name="settings_default_directory_title">المجلد الإفتراضى</string>
-    <string name="settings_standard_directories_title">المجلدات الأساسية</string>
-    <string name="settings_standard_directories_summary_empty">لم يتم تمكين المجلدات الأساسية</string>
     <string name="settings_standard_directory_gallery_summary">صور وفيديوهات الجهاز</string>
     <string name="settings_standard_directory_music_summary">أغاني الجهاز</string>
     <string name="settings_bookmark_directories_title">مجلدات الإشارات المرجعية</string>
     <string name="settings_bookmark_directories_summary_empty">لا توجد مجلدات الإشارات المرجعية</string>
+    <string name="settings_sidebar_title">الشريط الجانبي</string>
+    <string name="settings_sidebar_summary_empty">لا يُعرض شيء</string>
+    <string name="settings_sidebar_preview">معاينة</string>
     <string name="settings_root_strategy_title">وضع الروت أو Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="zero">لديك %1$,d عملية ملف قيد التشغيل وقد يؤدي تغيير وضع الوصول إلى الجذر الآن إلى حدوث خطأ غير متوقع. هل أنت متأكد أنك تريد تغييره الآن؟</item>

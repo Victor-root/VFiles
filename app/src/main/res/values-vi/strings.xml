@@ -406,8 +406,6 @@
     <string name="file_properties_checksum_compare_no_match">Không tìm thấy mã kiểm tra nào khớp</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Bộ nhớ trong</string>
-    <string name="storage_list_title">Kho lưu trữ</string>
-    <string name="storage_list_empty">Không có kho lưu trữ</string>
     <string name="storage_add_storage_title">Thêm kho lưu trữ</string>
     <string name="storage_add_storage_document_tree">Bộ nhớ ngoài</string>
     <string name="storage_add_storage_ftp_server">Máy chủ FTP</string>
@@ -682,12 +680,13 @@
     </string-array>
     <string name="settings_behavior_title">Hành vi</string>
     <string name="settings_default_directory_title">Thư mục mặc định</string>
-    <string name="settings_standard_directories_title">Các thư mục tiêu chuẩn</string>
-    <string name="settings_standard_directories_summary_empty">Không bật thư mục tiêu chuẩn nào</string>
     <string name="settings_standard_directory_gallery_summary">Ảnh và video trên thiết bị</string>
     <string name="settings_standard_directory_music_summary">Bài hát trên thiết bị</string>
     <string name="settings_bookmark_directories_title">Đánh dấu thư mục</string>
     <string name="settings_bookmark_directories_summary_empty">Không có thư mục nào được đánh dấu</string>
+    <string name="settings_sidebar_title">Thanh bên</string>
+    <string name="settings_sidebar_summary_empty">Không có gì được hiển thị</string>
+    <string name="settings_sidebar_preview">Xem trước</string>
     <string name="settings_root_strategy_title">Chế độ truy cập root hoặc Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="other">Bạn có %1$,d thao tác với tệp đang chạy và việc thay đổi chế độ truy cập root ngay bây giờ có thể gây ra lỗi không mong đợi. Bạn có chắc bạn muốn thay đổi ngay không?</item>

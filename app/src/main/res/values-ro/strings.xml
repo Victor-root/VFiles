@@ -471,8 +471,6 @@
     <string name="file_properties_checksum_compare_no_match">Nicio sumă de control corespunzătoare</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Stocare internă</string>
-    <string name="storage_list_title">Stocare</string>
-    <string name="storage_list_empty">Nu există stocare</string>
     <string name="storage_add_storage_title">Adaugă stocare</string>
     <string name="storage_add_storage_document_tree">Stocare externă</string>
     <string name="storage_add_storage_ftp_server">Server FTP</string>
@@ -755,12 +753,13 @@
     </string-array>
     <string name="settings_behavior_title">Comportament</string>
     <string name="settings_default_directory_title">Dosar implicit</string>
-    <string name="settings_standard_directories_title">Dosare standard</string>
-    <string name="settings_standard_directories_summary_empty">Dosarele standard nu sunt pornite</string>
     <string name="settings_standard_directory_gallery_summary">Fotografiile și videoclipurile de pe dispozitiv</string>
     <string name="settings_standard_directory_music_summary">Melodiile de pe dispozitiv</string>
     <string name="settings_bookmark_directories_title">Dosare cu marcaje</string>
     <string name="settings_bookmark_directories_summary_empty">Nu există dosare cu marcaje</string>
+    <string name="settings_sidebar_title">Bară laterală</string>
+    <string name="settings_sidebar_summary_empty">Nu se afișează nimic</string>
+    <string name="settings_sidebar_preview">Previzualizare</string>
     <string name="settings_root_strategy_title">Mod de acces root sau Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Aveți %1$,d operațiune cu fișiere în desfășurare și schimbarea accesului de root acum ar putea rezulta o eroare neaștetată. Ești sigur că dorești să facia ceastă schimbare acum ?</item>

@@ -502,8 +502,6 @@
     <string name="file_properties_checksum_compare_no_match">Nie znaleziono pasującej sumy kontrolnej</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Pamięć wewnętrzna</string>
-    <string name="storage_list_title">Pamięć</string>
-    <string name="storage_list_empty">Brak nośników</string>
     <string name="storage_add_storage_title">Dodaj nośnik</string>
     <string name="storage_add_storage_document_tree">Zewnętrzny nośnik pamięci</string>
     <string name="storage_add_storage_ftp_server">Serwer FTP</string>
@@ -791,12 +789,13 @@
     </string-array>
     <string name="settings_behavior_title">Zachowanie</string>
     <string name="settings_default_directory_title">Domyślny katalog</string>
-    <string name="settings_standard_directories_title">Standardowe katalogi</string>
-    <string name="settings_standard_directories_summary_empty">Nie włączono żadnych standardowych katalogów</string>
     <string name="settings_standard_directory_gallery_summary">Zdjęcia i filmy na urządzeniu</string>
     <string name="settings_standard_directory_music_summary">Utwory na urządzeniu</string>
     <string name="settings_bookmark_directories_title">Katalogi dodane do zakładek</string>
     <string name="settings_bookmark_directories_summary_empty">Brak katalogów dodanych do zakładek</string>
+    <string name="settings_sidebar_title">Pasek boczny</string>
+    <string name="settings_sidebar_summary_empty">Nic nie jest wyświetlane</string>
+    <string name="settings_sidebar_preview">Podgląd</string>
     <string name="settings_root_strategy_title">Tryb dostępu do roota lub Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Masz uruchomione %1$,d operację na pliku, a zmiana trybu dostępu roota może teraz spowodować nieoczekiwany błąd. Czy na pewno chcesz to teraz zmienić?</item>

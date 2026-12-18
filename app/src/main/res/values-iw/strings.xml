@@ -502,8 +502,6 @@
     <string name="file_properties_checksum_compare_no_match">לא נמצא סיכום ביקורת תואם</string>
     <string name="storage_file_system_root_title">שורש</string>
     <string name="storage_internal_storage">אחסון פנימי</string>
-    <string name="storage_list_title">אחסון</string>
-    <string name="storage_list_empty">ללא אחסון</string>
     <string name="storage_add_storage_title">הוספת אחסון</string>
     <string name="storage_add_storage_document_tree">אחסון חיצוני</string>
     <string name="storage_add_storage_ftp_server">שרת FTP</string>
@@ -791,12 +789,13 @@
     </string-array>
     <string name="settings_behavior_title">התנהגות</string>
     <string name="settings_default_directory_title">תיקיית ברירת מחדל</string>
-    <string name="settings_standard_directories_title">תיקיות סטנדרטיות</string>
-    <string name="settings_standard_directories_summary_empty">תיקיות סטנדרטיות לא מופעל</string>
     <string name="settings_standard_directory_gallery_summary">תמונות וסרטונים מהמכשיר</string>
     <string name="settings_standard_directory_music_summary">שירים מהמכשיר</string>
     <string name="settings_bookmark_directories_title">תיקיות סימניות</string>
     <string name="settings_bookmark_directories_summary_empty">אין תיקיות סימניות</string>
+    <string name="settings_sidebar_title">סרגל צד</string>
+    <string name="settings_sidebar_summary_empty">לא מוצג דבר</string>
+    <string name="settings_sidebar_preview">תצוגה מקדימה</string>
     <string name="settings_root_strategy_title">מצב גישת שורש או Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">יש לך פעולה קובץ שרצה ושינוי מצב גישת שורש כעת עלול לגרום לשגיאה בלתי צפויה. האם בוודאות ברצונך לשנות זאת כעת?</item>

@@ -437,8 +437,6 @@
     <string name="file_properties_checksum_compare_no_match">Ez da bat datorren kontrol-baturarik aurkitu</string>
     <string name="storage_file_system_root_title">Erroa</string>
     <string name="storage_internal_storage">Barne-biltegiratzea</string>
-    <string name="storage_list_title">Biltegiak</string>
-    <string name="storage_list_empty">Biltegirik ez</string>
     <string name="storage_add_storage_title">Gehitu biltegia</string>
     <string name="storage_add_storage_document_tree">Kanpoko biltegia</string>
     <string name="storage_add_storage_ftp_server">FTP zerbitzaria</string>
@@ -664,12 +662,13 @@
     </string-array>
     <string name="settings_behavior_title">Portaera</string>
     <string name="settings_default_directory_title">Lehenetsitako karpeta</string>
-    <string name="settings_standard_directories_title">Karpeta estandarrak</string>
-    <string name="settings_standard_directories_summary_empty">Ez da karpeta estandarrik gaitu</string>
     <string name="settings_standard_directory_gallery_summary">Gailuko argazkiak eta bideoak</string>
     <string name="settings_standard_directory_music_summary">Gailuko abestiak</string>
     <string name="settings_bookmark_directories_title">Karpeten laster-markak</string>
     <string name="settings_bookmark_directories_summary_empty">Karpeten laster-markarik ez</string>
+    <string name="settings_sidebar_title">Alboko barra</string>
+    <string name="settings_sidebar_summary_empty">Ez da ezer erakusten</string>
+    <string name="settings_sidebar_preview">Aurrebista</string>
     <string name="settings_root_strategy_title">Root edo Shizuku sarbidea modua</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Eragiketa %1$,d duzu abian eta root sarbide modua orain aldatzeak ustekabeko errorea sortu dezake. Ziur orain aldatu nahi duzula?</item>

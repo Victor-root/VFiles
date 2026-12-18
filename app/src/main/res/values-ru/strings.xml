@@ -504,8 +504,6 @@
     <string name="file_properties_checksum_compare_no_match">Соответствующая контрольная сумма не найдена</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Внутренняя память</string>
-    <string name="storage_list_title">Накопитель</string>
-    <string name="storage_list_empty">Нет накопителей</string>
     <string name="storage_add_storage_title">Добавить накопитель</string>
     <string name="storage_add_storage_document_tree">Внешний накопитель</string>
     <string name="storage_add_storage_ftp_server">FTP-сервер</string>
@@ -793,12 +791,13 @@
     </string-array>
     <string name="settings_behavior_title">Поведение</string>
     <string name="settings_default_directory_title">Папка по умолчанию</string>
-    <string name="settings_standard_directories_title">Стандартные папки</string>
-    <string name="settings_standard_directories_summary_empty">Стандартные папки не включены</string>
     <string name="settings_standard_directory_gallery_summary">Фото и видео на устройстве</string>
     <string name="settings_standard_directory_music_summary">Треки на устройстве</string>
     <string name="settings_bookmark_directories_title">Закладки папок</string>
     <string name="settings_bookmark_directories_summary_empty">Нет закладок папок</string>
+    <string name="settings_sidebar_title">Боковая панель</string>
+    <string name="settings_sidebar_summary_empty">Ничего не отображается</string>
+    <string name="settings_sidebar_preview">Предпросмотр</string>
     <string name="settings_root_strategy_title">Root- или Shizuku-доступ</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">У вас запущена %1$,d файловая операция и изменение режима root-доступа может привести к непредвиденной ошибке. Вы уверены, что хотите изменить сейчас?</item>

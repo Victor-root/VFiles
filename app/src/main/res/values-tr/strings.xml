@@ -437,8 +437,6 @@
     <string name="file_properties_checksum_compare_no_match">Eşleşen sağlama toplamı bulunamadı</string>
     <string name="storage_file_system_root_title">Kök</string>
     <string name="storage_internal_storage">Dahili depolama</string>
-    <string name="storage_list_title">Depolama</string>
-    <string name="storage_list_empty">Depolama yok</string>
     <string name="storage_add_storage_title">Depolama ekle</string>
     <string name="storage_add_storage_document_tree">Harici depolama</string>
     <string name="storage_add_storage_ftp_server">FTP sunucu</string>
@@ -717,12 +715,13 @@
     </string-array>
     <string name="settings_behavior_title">Davranış</string>
     <string name="settings_default_directory_title">Varsayılan klasör</string>
-    <string name="settings_standard_directories_title">Standart klasörler</string>
-    <string name="settings_standard_directories_summary_empty">Hiçbir standart klasör etkinleştirilmedi</string>
     <string name="settings_standard_directory_gallery_summary">Cihazın fotoğrafları ve videoları</string>
     <string name="settings_standard_directory_music_summary">Cihazın şarkıları</string>
     <string name="settings_bookmark_directories_title">Yer işareti klasörleri</string>
     <string name="settings_bookmark_directories_summary_empty">Yer işareti klasörü yok</string>
+    <string name="settings_sidebar_title">Kenar çubuğu</string>
+    <string name="settings_sidebar_summary_empty">Hiçbir şey gösterilmiyor</string>
+    <string name="settings_sidebar_preview">Önizleme</string>
     <string name="settings_root_strategy_title">Kök veya Shizuku erişim modu</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Çalışan %1$,d dosya işleminiz var ve şimdi kök erişim modunu değiştirmek beklenmeyen hatalara neden olabilir. Şimdi değiştirmek istediğinizden emin misiniz?</item>

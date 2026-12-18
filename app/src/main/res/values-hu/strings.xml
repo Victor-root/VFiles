@@ -437,8 +437,6 @@
     <string name="file_properties_checksum_compare_no_match">Nincs egyező ellenőrzőösszeg</string>
     <string name="storage_file_system_root_title">Gyökér</string>
     <string name="storage_internal_storage">Belső tárhely</string>
-    <string name="storage_list_title">Tároló</string>
-    <string name="storage_list_empty">Nincs tároló</string>
     <string name="storage_add_storage_title">Tároló hozzáadása</string>
     <string name="storage_add_storage_document_tree">Külső tároló</string>
     <string name="storage_add_storage_ftp_server">FTP-kiszolgáló</string>
@@ -717,12 +715,13 @@
     </string-array>
     <string name="settings_behavior_title">Viselkedés</string>
     <string name="settings_default_directory_title">Alapértelmezett mappa</string>
-    <string name="settings_standard_directories_title">Szokásos mappák</string>
-    <string name="settings_standard_directories_summary_empty">A szokásos mappák nem engedélyezettek</string>
     <string name="settings_standard_directory_gallery_summary">Az eszközön lévő fotók és videók</string>
     <string name="settings_standard_directory_music_summary">Az eszközön lévő dalok</string>
     <string name="settings_bookmark_directories_title">Mappák könyvjelzőzése</string>
     <string name="settings_bookmark_directories_summary_empty">Nincsenek könyvjelzőzött mappák</string>
+    <string name="settings_sidebar_title">Oldalsáv</string>
+    <string name="settings_sidebar_summary_empty">Semmi sem jelenik meg</string>
+    <string name="settings_sidebar_preview">Előnézet</string>
     <string name="settings_root_strategy_title">Root vagy Shizuku hozzáférési mód</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">%1$,d fájlművelet fut, és a root hozzáférési mód átváltása váratlan hibát okozhat. Biztos, hogy most módosítja?</item>

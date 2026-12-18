@@ -68,7 +68,8 @@ import me.zhanghai.android.files.util.startActivitySafe
  * [focusCheckedItemRequest] above 0 moves the D-pad focus to the item of the current folder, or the
  * first item, like when the drawer opens. While it isn't [isShown] on a D-pad, it's kept scrolled
  * to where focusing that item would scroll it, so that it opens there without scrolling. On a
- * touch screen, it opens where it was left, at the top at first.
+ * touch screen, it opens where it was left, at the top at first. While [isReadOnly], like for a
+ * preview, its items can't be clicked or focused.
  */
 // For LocalBringIntoViewSpec.
 @OptIn(ExperimentalFoundationApi::class)
@@ -83,7 +84,8 @@ fun NavigationDrawerContent(
     isShown: Boolean,
     modifier: Modifier = Modifier,
     listState: LazyListState = rememberLazyListState(),
-    contentPadding: PaddingValues = PaddingValues()
+    contentPadding: PaddingValues = PaddingValues(),
+    isReadOnly: Boolean = false
 ) {
     val context = LocalContext.current
     val navigator = LocalNavigator.current
@@ -199,6 +201,7 @@ fun NavigationDrawerContent(
                     isChecked = index == checkedIndex,
                     listener = listener,
                     subtitleKey = subtitleKey,
+                    isReadOnly = isReadOnly,
                     modifier = if (index == focusedIndex) {
                         Modifier.focusRequester(checkedItemFocusRequester)
                     } else {
@@ -217,6 +220,7 @@ private fun NavigationItemRow(
     isChecked: Boolean,
     listener: NavigationItem.Listener,
     subtitleKey: Any?,
+    isReadOnly: Boolean,
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
@@ -237,7 +241,7 @@ private fun NavigationItemRow(
             .heightIn(min = 56.dp)
             .clip(CircleShape)
             .then(
-                if (item.isHeader) {
+                if (item.isHeader || isReadOnly) {
                     Modifier
                 } else {
                     Modifier.combinedClickable(
@@ -299,3 +303,6 @@ private fun NavigationItemRow(
         }
     }
 }
+
+/** The width of the drawer, as long as the screen is wide enough. */
+val NAVIGATION_DRAWER_WIDTH = 320.dp

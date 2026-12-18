@@ -471,8 +471,6 @@
     <string name="file_properties_checksum_compare_no_match">Nessun checksum corrispondente trovato</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Memoria interna</string>
-    <string name="storage_list_title">Archiviazione</string>
-    <string name="storage_list_empty">Nessuna archiviazione</string>
     <string name="storage_add_storage_title">Aggiungi archiviazione</string>
     <string name="storage_add_storage_document_tree">Archiviazione esterna</string>
     <string name="storage_add_storage_ftp_server">Server FTP</string>
@@ -756,12 +754,13 @@
     </string-array>
     <string name="settings_behavior_title">Comportamento</string>
     <string name="settings_default_directory_title">Cartella predefinita</string>
-    <string name="settings_standard_directories_title">Cartelle standard</string>
-    <string name="settings_standard_directories_summary_empty">Nessuna cartella standard attivata</string>
     <string name="settings_standard_directory_gallery_summary">Foto e video del dispositivo</string>
     <string name="settings_standard_directory_music_summary">Brani del dispositivo</string>
     <string name="settings_bookmark_directories_title">Cartelle segnalibri</string>
     <string name="settings_bookmark_directories_summary_empty">Nessuna cartella per segnalibri</string>
+    <string name="settings_sidebar_title">Barra laterale</string>
+    <string name="settings_sidebar_summary_empty">Nessun elemento mostrato</string>
+    <string name="settings_sidebar_preview">Anteprima</string>
     <string name="settings_root_strategy_title">Modalità di accesso root o Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">È in corso %1$,d operazione su file e cambiare ora la modalità di accesso root potrebbe causare un errore. Sei sicuro di volere cambiarla ora?</item>

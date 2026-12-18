@@ -471,8 +471,6 @@
     <string name="file_properties_checksum_compare_no_match">No se ha encontrado ninguna coincidencia</string>
     <string name="storage_file_system_root_title">Raíz</string>
     <string name="storage_internal_storage">Almacenamiento interno</string>
-    <string name="storage_list_title">Almacenamiento</string>
-    <string name="storage_list_empty">No hay almacenamiento</string>
     <string name="storage_add_storage_title">Añadir almacenamiento</string>
     <string name="storage_add_storage_document_tree">Almacenamiento externo</string>
     <string name="storage_add_storage_ftp_server">Servidor FTP</string>
@@ -756,12 +754,13 @@
     </string-array>
     <string name="settings_behavior_title">Comportamiento</string>
     <string name="settings_default_directory_title">Carpeta predeterminada</string>
-    <string name="settings_standard_directories_title">Carpetas estándar</string>
-    <string name="settings_standard_directories_summary_empty">Ninguna carpeta estándar habilitada</string>
     <string name="settings_standard_directory_gallery_summary">Fotos y vídeos del dispositivo</string>
     <string name="settings_standard_directory_music_summary">Canciones del dispositivo</string>
     <string name="settings_bookmark_directories_title">Carpetas fijadas</string>
     <string name="settings_bookmark_directories_summary_empty">Sin carpetas fijadas</string>
+    <string name="settings_sidebar_title">Barra lateral</string>
+    <string name="settings_sidebar_summary_empty">No se muestra nada</string>
+    <string name="settings_sidebar_preview">Vista previa</string>
     <string name="settings_root_strategy_title">Modo de acceso administrativo o Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Tienes %1$,d operaciones de archivo ejecutándose y cambiar el modo de acceso administrativo puede causar errores inesperados. ¿Estás seguro que quieres cambiarlo ahora?</item>

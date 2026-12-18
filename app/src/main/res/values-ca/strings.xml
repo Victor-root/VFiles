@@ -440,8 +440,6 @@
     <string name="file_properties_checksum_compare_no_match">No s\'ha trobat cap suma de verificació coincident</string>
     <string name="storage_file_system_root_title">Arrel</string>
     <string name="storage_internal_storage">Emmagatzematge intern</string>
-    <string name="storage_list_title">Emmagatzematge</string>
-    <string name="storage_list_empty">Sense emmagatzematge</string>
     <string name="storage_add_storage_title">Afegeix l\'emmagatzematge</string>
     <string name="storage_add_storage_document_tree">Emmagatzematge extern</string>
     <string name="storage_add_storage_ftp_server">Servidor FTP</string>
@@ -721,12 +719,13 @@
     </string-array>
     <string name="settings_behavior_title">Comportament</string>
     <string name="settings_default_directory_title">Carpeta predeterminada</string>
-    <string name="settings_standard_directories_title">Carpetes estàndard</string>
-    <string name="settings_standard_directories_summary_empty">No hi ha cap carpeta estàndard activada</string>
     <string name="settings_standard_directory_gallery_summary">Fotos i vídeos del dispositiu</string>
     <string name="settings_standard_directory_music_summary">Cançons del dispositiu</string>
     <string name="settings_bookmark_directories_title">Carpetes de marcadors</string>
     <string name="settings_bookmark_directories_summary_empty">No hi ha cap carpeta de marcadors</string>
+    <string name="settings_sidebar_title">Barra lateral</string>
+    <string name="settings_sidebar_summary_empty">No es mostra res</string>
+    <string name="settings_sidebar_preview">Previsualització</string>
     <string name="settings_root_strategy_title">Mode d\'accés root o Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Hi ha %1$,d operació de fitxer executant-se ara mateix. Canviar el mode d\'accés root podria provocar un error inesperat. Esteu segur que voleu canviar-lo ara?</item>

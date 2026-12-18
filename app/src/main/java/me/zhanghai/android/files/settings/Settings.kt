@@ -176,6 +176,11 @@ object Settings {
     val STANDARD_DIRECTORY_ORDER: Setting<List<String>> =
         ParcelValueSetting(R.string.pref_key_standard_directory_order, emptyList())
 
+    // The keys of the standard directories and storages in the order of the drawer chosen by the
+    // user, or empty for the standard directories then the storages.
+    val SIDEBAR_ORDER: Setting<List<String>> =
+        ParcelValueSetting(R.string.pref_key_sidebar_order, emptyList())
+
     val BOOKMARK_DIRECTORIES: Setting<List<BookmarkDirectory>> =
         ParcelValueSetting(R.string.pref_key_bookmark_directories, emptyList())
 

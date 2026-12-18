@@ -137,6 +137,7 @@ import me.zhanghai.android.files.music.MiniMusicPlayer
 import me.zhanghai.android.files.music.MusicPlaybackService
 import me.zhanghai.android.files.music.MusicPlayerDestination
 import me.zhanghai.android.files.music.rememberMusicController
+import me.zhanghai.android.files.navigation.NAVIGATION_DRAWER_WIDTH
 import me.zhanghai.android.files.navigation.NavigationDrawerContent
 import me.zhanghai.android.files.provider.archive.ArchiveHeaderEncryptedException
 import me.zhanghai.android.files.settings.Settings
@@ -473,7 +474,6 @@ private fun EndRevealVisibility(
 // Like the search of Omnify.
 private const val END_REVEAL_MILLIS = 300
 
-private val DRAWER_MAX_WIDTH = 320.dp
 private val DRAWER_SCREEN_EDGE_MARGIN = 56.dp
 
 @Composable
@@ -497,7 +497,7 @@ private fun FileListModalDrawer(
         drawerContent = {
             ModalDrawerSheet(
                 modifier = Modifier
-                    .width(min(windowWidth - DRAWER_SCREEN_EDGE_MARGIN, DRAWER_MAX_WIDTH))
+                    .width(min(windowWidth - DRAWER_SCREEN_EDGE_MARGIN, NAVIGATION_DRAWER_WIDTH))
                     // The D-pad stays in the drawer while it's open, and right closes it.
                     .focusProperties { onEnter = { if (!isOpening) cancelFocusChange() } }
                     .focusGroup()
@@ -749,7 +749,7 @@ private fun FileListScaffold(
                     enter = expandHorizontally(),
                     exit = shrinkHorizontally()
                 ) {
-                    Surface(modifier = Modifier.width(DRAWER_MAX_WIDTH)) {
+                    Surface(modifier = Modifier.width(NAVIGATION_DRAWER_WIDTH)) {
                         persistentDrawer(Modifier.fillMaxHeight())
                     }
                 }

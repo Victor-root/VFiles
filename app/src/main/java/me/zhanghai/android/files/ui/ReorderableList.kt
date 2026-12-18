@@ -219,19 +219,30 @@ fun Modifier.reorderableItem(state: ReorderableListState, key: Any): Modifier {
     )
 }
 
-/** Links a clickable item with the handle it holds, which a D-pad doesn't move to by itself. */
-class ReorderableItemFocus {
+/**
+ * Links a clickable item with the handle it holds, which a D-pad doesn't move to by itself, through
+ * the control between them if it [hasControl], like a switch.
+ */
+class ReorderableItemFocus(val hasControl: Boolean = false) {
     val item = FocusRequester()
+    val control = FocusRequester()
     val handle = FocusRequester()
 }
 
 fun Modifier.reorderableItemFocus(focus: ReorderableItemFocus): Modifier =
     focusRequester(focus.item)
-        .focusProperties { right = focus.handle }
+        .focusProperties { right = if (focus.hasControl) focus.control else focus.handle }
         .ignoreClickKeyRepeat()
 
+fun Modifier.reorderableItemControlFocus(focus: ReorderableItemFocus): Modifier =
+    focusRequester(focus.control).focusProperties {
+        left = focus.item
+        right = focus.handle
+    }
+
 fun Modifier.reorderDragHandleFocus(focus: ReorderableItemFocus): Modifier =
-    focusRequester(focus.handle).focusProperties { left = focus.item }
+    focusRequester(focus.handle)
+        .focusProperties { left = if (focus.hasControl) focus.control else focus.item }
 
 /**
  * The handle that drags the item with [key], or moves it with a D-pad: the center key picks the item

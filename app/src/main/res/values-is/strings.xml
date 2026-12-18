@@ -442,8 +442,6 @@
     <string name="file_properties_checksum_compare_no_match">Engin samsvarandi gátsumma fannst</string>
     <string name="storage_file_system_root_title">Rót</string>
     <string name="storage_internal_storage">Innri geymsla</string>
-    <string name="storage_list_title">Geymslurými</string>
-    <string name="storage_list_empty">Ekkert geymslurými</string>
     <string name="storage_add_storage_title">Bæta við geymslurými</string>
     <string name="storage_add_storage_document_tree">Ytra geymslurými</string>
     <string name="storage_add_storage_ftp_server">FTP-netþjónn</string>
@@ -723,12 +721,13 @@
     </string-array>
     <string name="settings_behavior_title">Hegðun</string>
     <string name="settings_default_directory_title">Sjálfgefin mappa</string>
-    <string name="settings_standard_directories_title">Staðlaðar möppur</string>
-    <string name="settings_standard_directories_summary_empty">Engar staðlaðar möppur virkjaðar</string>
     <string name="settings_standard_directory_gallery_summary">Ljósmyndir og myndskeið tækisins</string>
     <string name="settings_standard_directory_music_summary">Lög tækisins</string>
     <string name="settings_bookmark_directories_title">Bókamerkjamöppur</string>
     <string name="settings_bookmark_directories_summary_empty">Engar bókamerkjamöppur</string>
+    <string name="settings_sidebar_title">Hliðarstika</string>
+    <string name="settings_sidebar_summary_empty">Ekkert er sýnt</string>
+    <string name="settings_sidebar_preview">Forskoðun</string>
     <string name="settings_root_strategy_title">Hamur kerfisstjóra- eða Shizuku-aðgangs</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Þú ert með %1$,d skráaaðgerð í gangi, ef skipt er núna yfir í rótaraðgangsham getur það valdið óvæntum villum. Ertu viss um að þú viljir skipta núna?</item>

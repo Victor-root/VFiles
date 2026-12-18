@@ -501,8 +501,6 @@
     <string name="file_properties_checksum_compare_no_match">Sutampančios kontrolinės sumos nerasta</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Vidinė atmintis</string>
-    <string name="storage_list_title">Saugykla</string>
-    <string name="storage_list_empty">Nėra saugyklos</string>
     <string name="storage_add_storage_title">Pridėti saugyklą</string>
     <string name="storage_add_storage_document_tree">Išorinė saugykla</string>
     <string name="storage_add_storage_ftp_server">FTP serveris</string>
@@ -789,12 +787,13 @@
     </string-array>
     <string name="settings_behavior_title">Elgsena</string>
     <string name="settings_default_directory_title">Numatytas aplankas</string>
-    <string name="settings_standard_directories_title">Standartiniai aplankai</string>
-    <string name="settings_standard_directories_summary_empty">Neįjungti jokie standartiniai aplankai</string>
     <string name="settings_standard_directory_gallery_summary">Įrenginio nuotraukos ir vaizdo įrašai</string>
     <string name="settings_standard_directory_music_summary">Įrenginio dainos</string>
     <string name="settings_bookmark_directories_title">Pažymėti aplankai</string>
     <string name="settings_bookmark_directories_summary_empty">Nėra pažymėtų aplankų</string>
+    <string name="settings_sidebar_title">Šoninė juosta</string>
+    <string name="settings_sidebar_summary_empty">Nieko nerodoma</string>
+    <string name="settings_sidebar_preview">Peržiūra</string>
     <string name="settings_root_strategy_title">Root arba Shizuku prieigos režimas</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Vykdoma %1$,d failų operacija, todėl dabar pakeitus root prieigos režimą gali įvykti netikėta klaida. Ar tikrai norite jį keisti dabar?</item>

@@ -31,7 +31,7 @@ import me.zhanghai.android.files.gallery.GalleryDestination
 import me.zhanghai.android.files.music.MusicDestination
 import me.zhanghai.android.files.settings.Settings
 import me.zhanghai.android.files.settings.SettingsDestination
-import me.zhanghai.android.files.settings.StandardDirectoryListDestination
+import me.zhanghai.android.files.settings.SidebarDestination
 import me.zhanghai.android.files.storage.AddStorageDestination
 import me.zhanghai.android.files.storage.FileSystemRoot
 import me.zhanghai.android.files.storage.Storage
@@ -54,17 +54,22 @@ val navigationItems: List<NavigationItem?>
                 // disappears automatically as soon as the first bookmark is added.
                 add(BookmarksHintItem())
             }
-            val standardDirectoryItems = standardDirectoryItems
-            if (standardDirectoryItems.isNotEmpty()) {
-                if (isNotEmpty()) {
+            add(null)
+            // In the order chosen by the user, with a divider between standard directories and
+            // storages wherever one follows the other.
+            var previousEntry: SidebarEntry? = null
+            for (entry in SidebarEntries.value) {
+                val item = entry.toNavigationItem() ?: continue
+                if (previousEntry != null && previousEntry::class != entry::class) {
                     add(null)
                 }
-                addAll(standardDirectoryItems)
+                add(item)
+                previousEntry = entry
             }
-            if (isNotEmpty()) {
+            // Removable volumes and adding a storage go with the storages.
+            if (previousEntry is SidebarEntry.StandardDirectoryEntry) {
                 add(null)
             }
-            addAll(storageItems)
             if (Environment::class.supportsExternalStorageManager()) {
                 // Starting with R, we can get read/write access to non-primary storage volumes with
                 // MANAGE_EXTERNAL_STORAGE. However before R, we only have read-only access to them
@@ -77,12 +82,21 @@ val navigationItems: List<NavigationItem?>
             addAll(menuItems)
         }
 
-private val storageItems: List<NavigationItem>
-    @Size(min = 0)
-    get() =
-        Settings.STORAGES.value.filter { it.isVisible }.map {
-            if (it.path != null) PathStorageItem(it) else IntentStorageItem(it)
+// Null for one hidden from the drawer.
+private fun SidebarEntry.toNavigationItem(): NavigationItem? {
+    if (!isShown) {
+        return null
+    }
+    return when (this) {
+        is SidebarEntry.StandardDirectoryEntry -> when {
+            standardDirectory.isGallery -> LibraryItem(standardDirectory, GalleryDestination)
+            standardDirectory.isMusic -> LibraryItem(standardDirectory, MusicDestination)
+            else -> StandardDirectoryItem(standardDirectory)
         }
+        is SidebarEntry.StorageEntry ->
+            if (storage.path != null) PathStorageItem(storage) else IntentStorageItem(storage)
+    }
+}
 
 private abstract class PathItem(val path: Path) : NavigationItem() {
     override val checkedPath: Path
@@ -392,19 +406,6 @@ private class AddStorageItem : NavigationItem() {
     }
 }
 
-private val standardDirectoryItems: List<NavigationItem>
-    @Size(min = 0)
-    get() =
-        StandardDirectories.value
-            .filter { it.isEnabled }
-            .map {
-                when {
-                    it.isGallery -> LibraryItem(it, GalleryDestination)
-                    it.isMusic -> LibraryItem(it, MusicDestination)
-                    else -> StandardDirectoryItem(it)
-                }
-            }
-
 // A library of media in place of a standard directory, like the gallery.
 private class LibraryItem(
     private val standardDirectory: StandardDirectory,
@@ -427,7 +428,7 @@ private class LibraryItem(
     }
 
     override fun onLongClick(listener: Listener): Boolean {
-        listener.navigate(StandardDirectoryListDestination)
+        listener.navigate(SidebarDestination)
         return true
     }
 }
@@ -452,7 +453,7 @@ private class StandardDirectoryItem(
     override fun getTitle(context: Context): String = standardDirectory.getTitle(context)
 
     override fun onLongClick(listener: Listener): Boolean {
-        listener.navigate(StandardDirectoryListDestination)
+        listener.navigate(SidebarDestination)
         return true
     }
 }
@@ -465,32 +466,8 @@ val standardDirectories: List<StandardDirectory>
                 val settings = settingsMap[it.key]
                 if (settings != null) it.withSettings(settings) else it
             }
-            .sortedByOrder(Settings.STANDARD_DIRECTORY_ORDER.value)
+            .sortedByOrder(Settings.STANDARD_DIRECTORY_ORDER.value) { it.key }
     }
-
-// In the order chosen by the user, with the directories added since then after the one before them
-// by default.
-private fun List<StandardDirectory>.sortedByOrder(order: List<String>): List<StandardDirectory> {
-    if (order.isEmpty()) {
-        return this
-    }
-    val directories = associateBy { it.key }
-    val sortedDirectories = order.mapNotNullTo(mutableListOf()) { directories[it] }
-    for ((index, directory) in withIndex()) {
-        if (directory.key !in order) {
-            val previousIndex = if (index > 0) sortedDirectories.indexOf(this[index - 1]) else -1
-            sortedDirectories.add(previousIndex + 1, directory)
-        }
-    }
-    return sortedDirectories
-}
-
-/** Moves a standard directory from one position to another, in the drawer too. */
-fun moveStandardDirectory(fromIndex: Int, toIndex: Int) {
-    val order = standardDirectories.mapTo(mutableListOf()) { it.key }
-        .apply { add(toIndex, removeAt(fromIndex)) }
-    Settings.STANDARD_DIRECTORY_ORDER.putValue(order)
-}
 
 private const val relativePathSeparator = ":"
 

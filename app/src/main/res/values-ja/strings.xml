@@ -409,8 +409,6 @@
     <string name="file_properties_checksum_compare_no_match">一致するチェックサムが見つかりません</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">内部ストレージ</string>
-    <string name="storage_list_title">ストレージ</string>
-    <string name="storage_list_empty">ストレージがありません</string>
     <string name="storage_add_storage_title">ストレージを追加</string>
     <string name="storage_add_storage_document_tree">外部ストレージ</string>
     <string name="storage_add_storage_ftp_server">FTP サーバー</string>
@@ -686,12 +684,13 @@
     </string-array>
     <string name="settings_behavior_title">動作</string>
     <string name="settings_default_directory_title">デフォルトのフォルダ</string>
-    <string name="settings_standard_directories_title">標準フォルダ</string>
-    <string name="settings_standard_directories_summary_empty">標準フォルダが有効化されていません</string>
     <string name="settings_standard_directory_gallery_summary">端末内の写真と動画</string>
     <string name="settings_standard_directory_music_summary">端末内の曲</string>
     <string name="settings_bookmark_directories_title">ブックマークフォルダ</string>
     <string name="settings_bookmark_directories_summary_empty">ブックマークフォルダがありません</string>
+    <string name="settings_sidebar_title">サイドバー</string>
+    <string name="settings_sidebar_summary_empty">何も表示されません</string>
+    <string name="settings_sidebar_preview">プレビュー</string>
     <string name="settings_root_strategy_title">Root / Shizuku アクセスモード</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="other">%1$,d 件のファイルが操作を実行中です。ルートアクセスモードを変更すると予期せぬエラーが発生することがあります。本当に今すぐ変更しますか？</item>

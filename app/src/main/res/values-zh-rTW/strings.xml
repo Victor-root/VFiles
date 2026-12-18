@@ -408,8 +408,6 @@
 
     <string name="storage_file_system_root_title">根目錄</string>
     <string name="storage_internal_storage">內部儲存空間</string>
-    <string name="storage_list_title">儲存空間</string>
-    <string name="storage_list_empty">無儲存空間</string>
     <string name="storage_add_storage_title">新增儲存空間</string>
     <string name="storage_add_storage_document_tree">外部儲存空間</string>
     <string name="storage_add_storage_ftp_server">FTP 伺服器</string>
@@ -687,12 +685,13 @@
     </string-array>
     <string name="settings_behavior_title">行為</string>
     <string name="settings_default_directory_title">預設資料夾</string>
-    <string name="settings_standard_directories_title">標準資料夾</string>
-    <string name="settings_standard_directories_summary_empty">未啟用標準資料夾</string>
     <string name="settings_standard_directory_gallery_summary">裝置上的相片和影片</string>
     <string name="settings_standard_directory_music_summary">裝置上的歌曲</string>
     <string name="settings_bookmark_directories_title">書籤資料夾</string>
     <string name="settings_bookmark_directories_summary_empty">無書籤資料夾</string>
+    <string name="settings_sidebar_title">側邊欄</string>
+    <string name="settings_sidebar_summary_empty">未顯示任何內容</string>
+    <string name="settings_sidebar_preview">預覽</string>
     <string name="settings_root_strategy_title">Root 或 Shizuku 存取模式</string>
     <string-array name="settings_root_strategy_entries">
         <item>僅普通存取</item>

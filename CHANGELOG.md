@@ -6,6 +6,9 @@
 - **A neutral header option,** in day mode, night mode or both: a grey header with the title and buttons in the theme color.
 - **An option to show only the path to the current folder,** without the subfolders left by going up.
 
+### 🔄 Changed
+- **One Sidebar setting for standard folders and storages:** show, hide and order them freely, storages above folders included, with a live preview of the sidebar on tablets.
+
 ## 🚀 v2.0.0 (2026-11-21)
 
 A full rewrite of the interface in Jetpack Compose, with a gallery, a music player, a video player and a PDF viewer built in, Shizuku support, and a smoother app on phones and Android TV alike.

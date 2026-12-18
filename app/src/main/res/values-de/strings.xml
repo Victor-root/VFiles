@@ -440,8 +440,6 @@
     <string name="file_properties_checksum_compare_no_match">Keine passende Prüfsumme gefunden</string>
     <string name="storage_file_system_root_title">Wurzel</string>
     <string name="storage_internal_storage">Interner Speicher</string>
-    <string name="storage_list_title">Speicher</string>
-    <string name="storage_list_empty">Kein Speicher</string>
     <string name="storage_add_storage_title">Speicher hinzufügen</string>
     <string name="storage_add_storage_document_tree">Externer Speicher</string>
     <string name="storage_add_storage_ftp_server">FTP-Server</string>
@@ -721,12 +719,13 @@
     </string-array>
     <string name="settings_behavior_title">Verhalten</string>
     <string name="settings_default_directory_title">Startordner</string>
-    <string name="settings_standard_directories_title">Standardordner</string>
-    <string name="settings_standard_directories_summary_empty">Keine Standardordner aktiviert</string>
     <string name="settings_standard_directory_gallery_summary">Fotos und Videos des Geräts</string>
     <string name="settings_standard_directory_music_summary">Titel des Geräts</string>
     <string name="settings_bookmark_directories_title">Lesezeichenordner</string>
     <string name="settings_bookmark_directories_summary_empty">Keine Lesezeichenordner</string>
+    <string name="settings_sidebar_title">Seitenleiste</string>
+    <string name="settings_sidebar_summary_empty">Nichts wird angezeigt</string>
+    <string name="settings_sidebar_preview">Vorschau</string>
     <string name="settings_root_strategy_title">Root- oder Shizuku-Zugriffsmodus</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Es läuft gerade %1$,d Dateioperation. Ändern des Zugriffsmodus könnte unerwartete Fehler hervorrufen. Zugriffsmodus dennoch ändern?</item>

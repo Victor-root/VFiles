@@ -502,8 +502,6 @@
     <string name="file_properties_checksum_compare_no_match">Žádný odpovídající kontrolní součet</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Vnitřní úložiště</string>
-    <string name="storage_list_title">Úložiště</string>
-    <string name="storage_list_empty">Žádné úložiště</string>
     <string name="storage_add_storage_title">Přidat úložiště</string>
     <string name="storage_add_storage_document_tree">Externí úložiště</string>
     <string name="storage_add_storage_ftp_server">Server FTP</string>
@@ -791,12 +789,13 @@
     </string-array>
     <string name="settings_behavior_title">Chování</string>
     <string name="settings_default_directory_title">Výchozí složka</string>
-    <string name="settings_standard_directories_title">Standartní složky</string>
-    <string name="settings_standard_directories_summary_empty">Nejsou povoleny žádné standartní složky</string>
     <string name="settings_standard_directory_gallery_summary">Fotky a videa v zařízení</string>
     <string name="settings_standard_directory_music_summary">Skladby v zařízení</string>
     <string name="settings_bookmark_directories_title">Založené složky</string>
     <string name="settings_bookmark_directories_summary_empty">Žádné založené složky</string>
+    <string name="settings_sidebar_title">Postranní panel</string>
+    <string name="settings_sidebar_summary_empty">Nic se nezobrazuje</string>
+    <string name="settings_sidebar_preview">Náhled</string>
     <string name="settings_root_strategy_title">Režim přístupu root nebo Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Právě probíhá %1$,d souborová operace a změna režimu přístupu root by mohla mít za následek nečekanou chybu. Jste si jisit, že ho chcete změnit nyní?</item>

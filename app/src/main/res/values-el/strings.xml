@@ -440,8 +440,6 @@
     <string name="file_properties_checksum_compare_no_match">Δεν βρέθηκε άθροισμα ελέγχου που ταιριάζει</string>
     <string name="storage_file_system_root_title">Ρίζα</string>
     <string name="storage_internal_storage">Εσωτερικός χώρος αποθήκευσης</string>
-    <string name="storage_list_title">Χώρος αποθήκευσης</string>
-    <string name="storage_list_empty">Χωρίς χώρο αποθήκευσης</string>
     <string name="storage_add_storage_title">Προσθήκη χώρου αποθήκευσης</string>
     <string name="storage_add_storage_document_tree">Εξωτερικός χώρος αποθήκευσης</string>
     <string name="storage_add_storage_ftp_server">Διακομιστής FTP</string>
@@ -721,12 +719,13 @@
     </string-array>
     <string name="settings_behavior_title">Συμπεριφορά</string>
     <string name="settings_default_directory_title">Προεπιλεγμένος φάκελος</string>
-    <string name="settings_standard_directories_title">Τυπικοί φάκελοι</string>
-    <string name="settings_standard_directories_summary_empty">Χωρίς ενεργούς τυπικούς φακέλους</string>
     <string name="settings_standard_directory_gallery_summary">Φωτογραφίες και βίντεο της συσκευής</string>
     <string name="settings_standard_directory_music_summary">Τραγούδια της συσκευής</string>
     <string name="settings_bookmark_directories_title">Φάκελοι σελιδοδείκτες</string>
     <string name="settings_bookmark_directories_summary_empty">Χωρίς φακέλους σελιδοδείκτες</string>
+    <string name="settings_sidebar_title">Πλευρική στήλη</string>
+    <string name="settings_sidebar_summary_empty">Δεν εμφανίζεται τίποτα</string>
+    <string name="settings_sidebar_preview">Προεπισκόπηση</string>
     <string name="settings_root_strategy_title">Λειτουργία πρόσβασης ρίζας ή Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Έχετε %1$,d αρχείο σε εκτέλεση και αλλαγή της λειτουργίας πρόσβασης root μπορεί να προκαλέσει τώρα μη αναμενόμενο σφάλμα. Είστε βέβαιοι ότι θέλετε να την αλλάξετε;</item>

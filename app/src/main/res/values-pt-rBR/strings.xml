@@ -472,8 +472,6 @@
     <string name="file_properties_checksum_compare_no_match">Nenhuma soma de verificação correspondente</string>
     <string name="storage_file_system_root_title">Root</string>
     <string name="storage_internal_storage">Armazenamento interno</string>
-    <string name="storage_list_title">Armazenamento</string>
-    <string name="storage_list_empty">Nenhum armazenamento</string>
     <string name="storage_add_storage_title">Adicionar armazenamento</string>
     <string name="storage_add_storage_document_tree">Armazenamento externo</string>
     <string name="storage_add_storage_ftp_server">Servidor FTP</string>
@@ -757,12 +755,13 @@
     </string-array>
     <string name="settings_behavior_title">Comportamento</string>
     <string name="settings_default_directory_title">Pasta padrão</string>
-    <string name="settings_standard_directories_title">Pastas padrão</string>
-    <string name="settings_standard_directories_summary_empty">Nenhuma pasta padrão ativada</string>
     <string name="settings_standard_directory_gallery_summary">Fotos e vídeos do dispositivo</string>
     <string name="settings_standard_directory_music_summary">Músicas do dispositivo</string>
     <string name="settings_bookmark_directories_title">Pastas de favoritos</string>
     <string name="settings_bookmark_directories_summary_empty">Nenhuma pasta de favoritos</string>
+    <string name="settings_sidebar_title">Barra lateral</string>
+    <string name="settings_sidebar_summary_empty">Nada é exibido</string>
+    <string name="settings_sidebar_preview">Prévia</string>
     <string name="settings_root_strategy_title">Modo de acesso root ou Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Você tem %1$,d operação de arquivo sendo executada e alterar o modo de acesso root agora pode resultar em erros inesperados. Tem certeza de que deseja alterar agora?</item>

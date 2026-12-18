@@ -27,12 +27,6 @@ object Storages {
         Settings.STORAGES.putValue(storages)
     }
 
-    fun move(fromPosition: Int, toPosition: Int) {
-        val bookmarkDirectories = Settings.STORAGES.value.toMutableList()
-            .apply { add(toPosition, removeAt(fromPosition)) }
-        Settings.STORAGES.putValue(bookmarkDirectories)
-    }
-
     fun remove(storage: Storage) {
         val bookmarkDirectories = Settings.STORAGES.value.toMutableList()
             .apply { removeFirst { it.id == storage.id } }

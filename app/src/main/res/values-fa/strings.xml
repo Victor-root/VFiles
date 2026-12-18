@@ -439,8 +439,6 @@
     <string name="file_properties_checksum_compare_no_match">هیچ چک‌سام مطابقی یافت نشد</string>
     <string name="storage_file_system_root_title">ریشه</string>
     <string name="storage_internal_storage">حافظه داخلی</string>
-    <string name="storage_list_title">ذخیره‌ساز</string>
-    <string name="storage_list_empty">بدون ذخیره‌ساز</string>
     <string name="storage_add_storage_title">افزودن ذخیره‌ساز</string>
     <string name="storage_add_storage_document_tree">ذخیره‌ساز خارجی</string>
     <string name="storage_add_storage_ftp_server">کارساز اف‌تی‌پی</string>
@@ -719,12 +717,13 @@
     </string-array>
     <string name="settings_behavior_title">رفتار</string>
     <string name="settings_default_directory_title">شاخهٔ پیش‌گزیده</string>
-    <string name="settings_standard_directories_title">شاخه‌های استاندارد</string>
-    <string name="settings_standard_directories_summary_empty">هیچ شاخهٔ استانداردی به کار انداخته نشده است</string>
     <string name="settings_standard_directory_gallery_summary">عکس‌ها و ویدیوهای افزاره</string>
     <string name="settings_standard_directory_music_summary">آهنگ‌های افزاره</string>
     <string name="settings_bookmark_directories_title">شاخه‌های نشان شده</string>
     <string name="settings_bookmark_directories_summary_empty">بدون شاخهٔ نشان شده</string>
+    <string name="settings_sidebar_title">نوار کناری</string>
+    <string name="settings_sidebar_summary_empty">چیزی نمایش داده نمی‌شود</string>
+    <string name="settings_sidebar_preview">پیش‌نمایش</string>
     <string name="settings_root_strategy_title">حالت دسترسی ریشه یا Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">شما %1$,d عملیات پروندهٔ در حال اجرا دارید و تغییر حالت دسترسی ریشه اکنون ممکن است منجر به خطای غیرمنتظره شود. آیا مطمئنید که اکنون می‌خواهید آن را تغییر دهید؟</item>
