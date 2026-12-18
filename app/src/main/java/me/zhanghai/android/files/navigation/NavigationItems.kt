@@ -46,28 +46,22 @@ import me.zhanghai.android.files.util.supportsExternalStorageManager
 val navigationItems: List<NavigationItem?>
     get() =
         mutableListOf<NavigationItem?>().apply {
-            val bookmarkDirectoryItems = bookmarkDirectoryItems
-            if (bookmarkDirectoryItems.isNotEmpty()) {
-                addAll(bookmarkDirectoryItems)
-            } else {
-                // No bookmarks yet: show a subtle hint so users discover the feature. It
-                // disappears automatically as soon as the first bookmark is added.
-                add(BookmarksHintItem())
-            }
-            add(null)
-            // In the order chosen by the user, with a divider between standard directories and
-            // storages wherever one follows the other.
+            // In the order chosen by the user, with a divider between bookmarks, standard
+            // directories and storages wherever one follows another.
             var previousEntry: SidebarEntry? = null
             for (entry in SidebarEntries.value) {
-                val item = entry.toNavigationItem() ?: continue
+                val items = entry.toNavigationItems()
+                if (items.isEmpty()) {
+                    continue
+                }
                 if (previousEntry != null && previousEntry::class != entry::class) {
                     add(null)
                 }
-                add(item)
+                addAll(items)
                 previousEntry = entry
             }
             // Removable volumes and adding a storage go with the storages.
-            if (previousEntry is SidebarEntry.StandardDirectoryEntry) {
+            if (previousEntry !is SidebarEntry.StorageEntry) {
                 add(null)
             }
             if (Environment::class.supportsExternalStorageManager()) {
@@ -82,19 +76,26 @@ val navigationItems: List<NavigationItem?>
             addAll(menuItems)
         }
 
-// Null for one hidden from the drawer.
-private fun SidebarEntry.toNavigationItem(): NavigationItem? {
+// None for one hidden from the drawer.
+private fun SidebarEntry.toNavigationItems(): List<NavigationItem> {
     if (!isShown) {
-        return null
+        return emptyList()
     }
     return when (this) {
-        is SidebarEntry.StandardDirectoryEntry -> when {
-            standardDirectory.isGallery -> LibraryItem(standardDirectory, GalleryDestination)
-            standardDirectory.isMusic -> LibraryItem(standardDirectory, MusicDestination)
-            else -> StandardDirectoryItem(standardDirectory)
-        }
-        is SidebarEntry.StorageEntry ->
+        // No bookmarks yet: a subtle hint so that users discover the feature, until the first
+        // bookmark is added.
+        SidebarEntry.BookmarksEntry ->
+            bookmarkDirectoryItems.ifEmpty { listOf(BookmarksHintItem()) }
+        is SidebarEntry.StandardDirectoryEntry -> listOf(
+            when {
+                standardDirectory.isGallery -> LibraryItem(standardDirectory, GalleryDestination)
+                standardDirectory.isMusic -> LibraryItem(standardDirectory, MusicDestination)
+                else -> StandardDirectoryItem(standardDirectory)
+            }
+        )
+        is SidebarEntry.StorageEntry -> listOf(
             if (storage.path != null) PathStorageItem(storage) else IntentStorageItem(storage)
+        )
     }
 }
 

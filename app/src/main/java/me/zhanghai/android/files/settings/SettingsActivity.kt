@@ -215,7 +215,7 @@ private fun BookmarkDirectoriesPreference() {
     )
 }
 
-private fun List<String>.formatListOr(emptySummary: String): String =
+internal fun List<String>.formatListOr(emptySummary: String): String =
     if (isNotEmpty()) ListFormatter.getInstance().format(this) else emptySummary
 
 @Composable

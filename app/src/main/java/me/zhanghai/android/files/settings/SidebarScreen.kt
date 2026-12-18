@@ -81,8 +81,8 @@ data object SidebarDestination : Destination {
 }
 
 /**
- * The standard folders and storages of the sidebar, shown or hidden and in any order, with the
- * sidebar itself next to them where the screen is large enough.
+ * The bookmarks, standard folders and storages of the sidebar, shown or hidden and in any order,
+ * with the sidebar itself next to them where the screen is large enough.
  */
 @Composable
 private fun SidebarScreen() {
@@ -146,6 +146,8 @@ private fun SidebarEntryList(contentPadding: PaddingValues, modifier: Modifier =
                 // The dragged item follows the finger instead.
                 val itemModifier = if (isDragged) Modifier else Modifier.animateItem()
                 when (entry) {
+                    is SidebarEntry.BookmarksEntry ->
+                        BookmarksRow(entry, reorderableListState, itemModifier)
                     is SidebarEntry.StandardDirectoryEntry ->
                         StandardDirectoryRow(entry, reorderableListState, itemModifier)
                     is SidebarEntry.StorageEntry ->
@@ -173,6 +175,31 @@ private fun SidebarEntryList(contentPadding: PaddingValues, modifier: Modifier =
             )
         }
     }
+}
+
+@Composable
+private fun BookmarksRow(
+    entry: SidebarEntry.BookmarksEntry,
+    reorderableListState: ReorderableListState,
+    modifier: Modifier = Modifier
+) {
+    val navigator = LocalNavigator.current
+    val bookmarkDirectories by Settings.BOOKMARK_DIRECTORIES.flow.collectAsState()
+    SidebarEntryRow(
+        key = entry.key,
+        title = entry.getName(LocalContext.current),
+        summary = bookmarkDirectories.map { it.name }.formatListOr(
+            stringResource(R.string.settings_bookmark_directories_summary_empty)
+        ),
+        iconRes = R.drawable.bookmark_icon_white_24dp,
+        iconTint = MaterialTheme.colorScheme.onSurfaceVariant,
+        // Always shown, with a hint while there are none.
+        isShown = null,
+        onShownChange = null,
+        onClick = { navigator.navigate(BookmarkDirectoryListDestination) },
+        reorderableListState = reorderableListState,
+        modifier = modifier
+    )
 }
 
 @Composable

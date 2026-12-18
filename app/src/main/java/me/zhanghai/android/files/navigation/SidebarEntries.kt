@@ -7,17 +7,33 @@ package me.zhanghai.android.files.navigation
 
 import android.content.Context
 import kotlinx.coroutines.flow.StateFlow
+import me.zhanghai.android.files.R
 import me.zhanghai.android.files.settings.Settings
 import me.zhanghai.android.files.storage.Storage
 import me.zhanghai.android.files.util.derivedStateFlow
 
-/** A standard directory or a storage, which are ordered freely among each other in the drawer. */
+/**
+ * The bookmarks, a standard directory or a storage, which are ordered freely among each other in
+ * the drawer.
+ */
 sealed class SidebarEntry {
     abstract val key: String
 
     abstract val isShown: Boolean
 
     abstract fun getName(context: Context): String
+
+    /** The bookmarks as a whole, managed on their own. */
+    data object BookmarksEntry : SidebarEntry() {
+        override val key: String
+            get() = "bookmarks"
+
+        override val isShown: Boolean
+            get() = true
+
+        override fun getName(context: Context): String =
+            context.getString(R.string.settings_bookmark_directories_title)
+    }
 
     class StandardDirectoryEntry(val standardDirectory: StandardDirectory) : SidebarEntry() {
         override val key: String
@@ -40,7 +56,7 @@ sealed class SidebarEntry {
     }
 }
 
-/** The standard directories and storages in the order of the drawer, hidden ones included. */
+/** The entries in the order of the drawer, hidden ones included. */
 object SidebarEntries {
     val flow: StateFlow<List<SidebarEntry>> = derivedStateFlow(
         Settings.STANDARD_DIRECTORY_SETTINGS.flow, Settings.STANDARD_DIRECTORY_ORDER.flow,
@@ -57,10 +73,11 @@ object SidebarEntries {
     }
 }
 
-// The standard directories then the storages, until the user orders them.
+// The bookmarks, the standard directories then the storages, until the user orders them.
 private val sidebarEntries: List<SidebarEntry>
     get() =
-        (standardDirectories.map { SidebarEntry.StandardDirectoryEntry(it) } +
+        (listOf(SidebarEntry.BookmarksEntry) +
+            standardDirectories.map { SidebarEntry.StandardDirectoryEntry(it) } +
             Settings.STORAGES.value.map { SidebarEntry.StorageEntry(it) })
             .sortedByOrder(Settings.SIDEBAR_ORDER.value) { it.key }
 
