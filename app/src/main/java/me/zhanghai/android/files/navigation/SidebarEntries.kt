@@ -24,12 +24,9 @@ sealed class SidebarEntry {
     abstract fun getName(context: Context): String
 
     /** The bookmarks as a whole, managed on their own. */
-    data object BookmarksEntry : SidebarEntry() {
+    data class BookmarksEntry(override val isShown: Boolean) : SidebarEntry() {
         override val key: String
             get() = "bookmarks"
-
-        override val isShown: Boolean
-            get() = true
 
         override fun getName(context: Context): String =
             context.getString(R.string.settings_bookmark_directories_title)
@@ -59,8 +56,8 @@ sealed class SidebarEntry {
 /** The entries in the order of the drawer, hidden ones included. */
 object SidebarEntries {
     val flow: StateFlow<List<SidebarEntry>> = derivedStateFlow(
-        Settings.STANDARD_DIRECTORY_SETTINGS.flow, Settings.STANDARD_DIRECTORY_ORDER.flow,
-        Settings.STORAGES.flow, Settings.SIDEBAR_ORDER.flow
+        Settings.SIDEBAR_BOOKMARKS_SHOWN.flow, Settings.STANDARD_DIRECTORY_SETTINGS.flow,
+        Settings.STANDARD_DIRECTORY_ORDER.flow, Settings.STORAGES.flow, Settings.SIDEBAR_ORDER.flow
     ) { sidebarEntries }
 
     val value: List<SidebarEntry>
@@ -76,7 +73,7 @@ object SidebarEntries {
 // The bookmarks, the standard directories then the storages, until the user orders them.
 private val sidebarEntries: List<SidebarEntry>
     get() =
-        (listOf(SidebarEntry.BookmarksEntry) +
+        (listOf(SidebarEntry.BookmarksEntry(Settings.SIDEBAR_BOOKMARKS_SHOWN.value)) +
             standardDirectories.map { SidebarEntry.StandardDirectoryEntry(it) } +
             Settings.STORAGES.value.map { SidebarEntry.StorageEntry(it) })
             .sortedByOrder(Settings.SIDEBAR_ORDER.value) { it.key }

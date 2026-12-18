@@ -193,9 +193,8 @@ private fun BookmarksRow(
         ),
         iconRes = R.drawable.bookmark_icon_white_24dp,
         iconTint = MaterialTheme.colorScheme.onSurfaceVariant,
-        // Always shown, with a hint while there are none.
-        isShown = null,
-        onShownChange = null,
+        isShown = entry.isShown,
+        onShownChange = { Settings.SIDEBAR_BOOKMARKS_SHOWN.putValue(it) },
         onClick = { navigator.navigate(BookmarkDirectoryListDestination) },
         reorderableListState = reorderableListState,
         modifier = modifier

@@ -181,6 +181,12 @@ object Settings {
     val SIDEBAR_ORDER: Setting<List<String>> =
         ParcelValueSetting(R.string.pref_key_sidebar_order, emptyList())
 
+    val SIDEBAR_BOOKMARKS_SHOWN: Setting<Boolean> =
+        BooleanSetting(
+            R.string.pref_key_sidebar_bookmarks_shown,
+            R.bool.pref_default_value_sidebar_bookmarks_shown
+        )
+
     val BOOKMARK_DIRECTORIES: Setting<List<BookmarkDirectory>> =
         ParcelValueSetting(R.string.pref_key_bookmark_directories, emptyList())
 

@@ -84,7 +84,7 @@ private fun SidebarEntry.toNavigationItems(): List<NavigationItem> {
     return when (this) {
         // No bookmarks yet: a subtle hint so that users discover the feature, until the first
         // bookmark is added.
-        SidebarEntry.BookmarksEntry ->
+        is SidebarEntry.BookmarksEntry ->
             bookmarkDirectoryItems.ifEmpty { listOf(BookmarksHintItem()) }
         is SidebarEntry.StandardDirectoryEntry -> listOf(
             when {
