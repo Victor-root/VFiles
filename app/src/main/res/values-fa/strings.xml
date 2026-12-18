@@ -724,6 +724,7 @@
     <string name="settings_sidebar_title">نوار کناری</string>
     <string name="settings_sidebar_summary_empty">چیزی نمایش داده نمی‌شود</string>
     <string name="settings_sidebar_preview">پیش‌نمایش</string>
+    <string name="settings_sidebar_add_storage_summary">میان‌بر برای افزودن فضای ذخیره‌سازی یا سرور</string>
     <string name="settings_root_strategy_title">حالت دسترسی ریشه یا Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">شما %1$,d عملیات پروندهٔ در حال اجرا دارید و تغییر حالت دسترسی ریشه اکنون ممکن است منجر به خطای غیرمنتظره شود. آیا مطمئنید که اکنون می‌خواهید آن را تغییر دهید؟</item>

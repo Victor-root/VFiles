@@ -798,6 +798,7 @@
     <string name="settings_sidebar_title">Боковая панель</string>
     <string name="settings_sidebar_summary_empty">Ничего не отображается</string>
     <string name="settings_sidebar_preview">Предпросмотр</string>
+    <string name="settings_sidebar_add_storage_summary">Ярлык для добавления хранилища или сервера</string>
     <string name="settings_root_strategy_title">Root- или Shizuku-доступ</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">У вас запущена %1$,d файловая операция и изменение режима root-доступа может привести к непредвиденной ошибке. Вы уверены, что хотите изменить сейчас?</item>

@@ -796,6 +796,7 @@
     <string name="settings_sidebar_title">Pasek boczny</string>
     <string name="settings_sidebar_summary_empty">Nic nie jest wyświetlane</string>
     <string name="settings_sidebar_preview">Podgląd</string>
+    <string name="settings_sidebar_add_storage_summary">Skrót do dodawania pamięci lub serwera</string>
     <string name="settings_root_strategy_title">Tryb dostępu do roota lub Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Masz uruchomione %1$,d operację na pliku, a zmiana trybu dostępu roota może teraz spowodować nieoczekiwany błąd. Czy na pewno chcesz to teraz zmienić?</item>

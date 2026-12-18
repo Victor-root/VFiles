@@ -761,6 +761,7 @@
     <string name="settings_sidebar_title">Barra lateral</string>
     <string name="settings_sidebar_summary_empty">No se muestra nada</string>
     <string name="settings_sidebar_preview">Vista previa</string>
+    <string name="settings_sidebar_add_storage_summary">Acceso directo para añadir un almacenamiento o un servidor</string>
     <string name="settings_root_strategy_title">Modo de acceso administrativo o Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Tienes %1$,d operaciones de archivo ejecutándose y cambiar el modo de acceso administrativo puede causar errores inesperados. ¿Estás seguro que quieres cambiarlo ahora?</item>

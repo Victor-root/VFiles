@@ -46,32 +46,41 @@ import me.zhanghai.android.files.util.supportsExternalStorageManager
 val navigationItems: List<NavigationItem?>
     get() =
         mutableListOf<NavigationItem?>().apply {
-            // In the order chosen by the user, with a divider between bookmarks, standard
-            // directories and storages wherever one follows another.
-            var previousEntry: SidebarEntry? = null
-            for (entry in SidebarEntries.value) {
-                val items = entry.toNavigationItems()
+            // Starting with R, we can get read/write access to non-primary storage volumes with
+            // MANAGE_EXTERNAL_STORAGE. However before R, we only have read-only access to them and
+            // need to use the Storage Access Framework instead, so hide them in this case to avoid
+            // confusion.
+            val storageVolumeItems = if (Environment::class.supportsExternalStorageManager()) {
+                storageVolumeItems
+            } else {
+                emptyList()
+            }
+            // In the order chosen by the user, with the removable volumes after the last storage,
+            // and a divider wherever an entry follows one of another group.
+            val entries = SidebarEntries.value
+            val lastStorageIndex =
+                entries.indexOfLast { it is SidebarEntry.StorageEntry && it.isShown }
+            val groupItems = mutableListOf<Pair<SidebarEntry.Group, List<NavigationItem>>>()
+            for ((index, entry) in entries.withIndex()) {
+                groupItems += entry.group to entry.toNavigationItems()
+                if (index == lastStorageIndex) {
+                    groupItems += SidebarEntry.Group.STORAGES to storageVolumeItems
+                }
+            }
+            if (lastStorageIndex == -1) {
+                groupItems += SidebarEntry.Group.STORAGES to storageVolumeItems
+            }
+            var previousGroup: SidebarEntry.Group? = null
+            for ((group, items) in groupItems) {
                 if (items.isEmpty()) {
                     continue
                 }
-                if (previousEntry != null && previousEntry::class != entry::class) {
+                if (previousGroup != null && group != previousGroup) {
                     add(null)
                 }
                 addAll(items)
-                previousEntry = entry
+                previousGroup = group
             }
-            // Removable volumes and adding a storage go with the storages.
-            if (previousEntry !is SidebarEntry.StorageEntry) {
-                add(null)
-            }
-            if (Environment::class.supportsExternalStorageManager()) {
-                // Starting with R, we can get read/write access to non-primary storage volumes with
-                // MANAGE_EXTERNAL_STORAGE. However before R, we only have read-only access to them
-                // and need to use the Storage Access Framework instead, so hide them in this case
-                // to avoid confusion.
-                addAll(storageVolumeItems)
-            }
-            add(AddStorageItem())
             add(null)
             addAll(menuItems)
         }
@@ -96,6 +105,7 @@ private fun SidebarEntry.toNavigationItems(): List<NavigationItem> {
         is SidebarEntry.StorageEntry -> listOf(
             if (storage.path != null) PathStorageItem(storage) else IntentStorageItem(storage)
         )
+        is SidebarEntry.AddStorageEntry -> listOf(AddStorageItem())
     }
 }
 

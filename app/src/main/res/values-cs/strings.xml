@@ -796,6 +796,7 @@
     <string name="settings_sidebar_title">Postranní panel</string>
     <string name="settings_sidebar_summary_empty">Nic se nezobrazuje</string>
     <string name="settings_sidebar_preview">Náhled</string>
+    <string name="settings_sidebar_add_storage_summary">Zkratka pro přidání úložiště nebo serveru</string>
     <string name="settings_root_strategy_title">Režim přístupu root nebo Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Právě probíhá %1$,d souborová operace a změna režimu přístupu root by mohla mít za následek nečekanou chybu. Jste si jisit, že ho chcete změnit nyní?</item>

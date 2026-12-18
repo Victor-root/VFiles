@@ -668,6 +668,7 @@
     <string name="settings_sidebar_title">Sivupalkki</string>
     <string name="settings_sidebar_summary_empty">Mitään ei näytetä</string>
     <string name="settings_sidebar_preview">Esikatselu</string>
+    <string name="settings_sidebar_add_storage_summary">Pikakuvake tallennustilan tai palvelimen lisäämiseen</string>
     <string name="settings_root_strategy_title">Root- tai Shizuku-käyttöoikeus</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">%1$,d tiedostotoiminto on käynnissä ja root-käyttöoikeuden muuttaminen saattaa johtaa odottamattomaan virheeseen. Haluatko varmasti muuttaa asetusta nyt?</item>

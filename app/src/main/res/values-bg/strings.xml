@@ -726,6 +726,7 @@
     <string name="settings_sidebar_title">Странична лента</string>
     <string name="settings_sidebar_summary_empty">Нищо не се показва</string>
     <string name="settings_sidebar_preview">Преглед</string>
+    <string name="settings_sidebar_add_storage_summary">Пряк път за добавяне на хранилище или сървър</string>
     <string name="settings_root_strategy_title">Достъп от суперпотребителя или Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">В момента се извършва действие с %1$,d файл и промяната на режима за достъп до правата на суперпотребителя може да доведе до неочаквана грешка. Сигурни ли сте, че желаете да промените режима сега?</item>

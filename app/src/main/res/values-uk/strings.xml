@@ -798,6 +798,7 @@
     <string name="settings_sidebar_title">Бічна панель</string>
     <string name="settings_sidebar_summary_empty">Нічого не показано</string>
     <string name="settings_sidebar_preview">Попередній перегляд</string>
+    <string name="settings_sidebar_add_storage_summary">Ярлик для додавання сховища або сервера</string>
     <string name="settings_root_strategy_title">Режим доступу root або Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">У вас запущена %1$,d файлова операція, і зміна режиму root доступу зараз може призвести до неочікуваної помилки. Ви впевнені, що хочете змінити його зараз?</item>

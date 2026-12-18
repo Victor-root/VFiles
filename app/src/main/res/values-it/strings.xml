@@ -761,6 +761,7 @@
     <string name="settings_sidebar_title">Barra laterale</string>
     <string name="settings_sidebar_summary_empty">Nessun elemento mostrato</string>
     <string name="settings_sidebar_preview">Anteprima</string>
+    <string name="settings_sidebar_add_storage_summary">Scorciatoia per aggiungere una memoria o un server</string>
     <string name="settings_root_strategy_title">Modalità di accesso root o Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">È in corso %1$,d operazione su file e cambiare ora la modalità di accesso root potrebbe causare un errore. Sei sicuro di volere cambiarla ora?</item>

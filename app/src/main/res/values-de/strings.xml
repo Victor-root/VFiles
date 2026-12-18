@@ -726,6 +726,7 @@
     <string name="settings_sidebar_title">Seitenleiste</string>
     <string name="settings_sidebar_summary_empty">Nichts wird angezeigt</string>
     <string name="settings_sidebar_preview">Vorschau</string>
+    <string name="settings_sidebar_add_storage_summary">Verknüpfung zum Hinzufügen eines Speichers oder Servers</string>
     <string name="settings_root_strategy_title">Root- oder Shizuku-Zugriffsmodus</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Es läuft gerade %1$,d Dateioperation. Ändern des Zugriffsmodus könnte unerwartete Fehler hervorrufen. Zugriffsmodus dennoch ändern?</item>

@@ -81,8 +81,8 @@ data object SidebarDestination : Destination {
 }
 
 /**
- * The bookmarks, standard folders and storages of the sidebar, shown or hidden and in any order,
- * with the sidebar itself next to them where the screen is large enough.
+ * The bookmarks, standard folders, storages and adding one of the sidebar, shown or hidden and in
+ * any order, with the sidebar itself next to them where the screen is large enough.
  */
 @Composable
 private fun SidebarScreen() {
@@ -152,6 +152,8 @@ private fun SidebarEntryList(contentPadding: PaddingValues, modifier: Modifier =
                         StandardDirectoryRow(entry, reorderableListState, itemModifier)
                     is SidebarEntry.StorageEntry ->
                         StorageRow(entry, reorderableListState, itemModifier)
+                    is SidebarEntry.AddStorageEntry ->
+                        AddStorageRow(entry, reorderableListState, itemModifier)
                 }
             }
         }
@@ -253,6 +255,27 @@ private fun StorageRow(
             null
         },
         onClick = { navigator.navigate(storage.createEditDestination()) },
+        reorderableListState = reorderableListState,
+        modifier = modifier
+    )
+}
+
+@Composable
+private fun AddStorageRow(
+    entry: SidebarEntry.AddStorageEntry,
+    reorderableListState: ReorderableListState,
+    modifier: Modifier = Modifier
+) {
+    val navigator = LocalNavigator.current
+    SidebarEntryRow(
+        key = entry.key,
+        title = entry.getName(LocalContext.current),
+        summary = stringResource(R.string.settings_sidebar_add_storage_summary),
+        iconRes = R.drawable.add_icon_white_24dp,
+        iconTint = MaterialTheme.colorScheme.onSurfaceVariant,
+        isShown = entry.isShown,
+        onShownChange = { Settings.SIDEBAR_ADD_STORAGE_SHOWN.putValue(it) },
+        onClick = { navigator.navigate(AddStorageDestination) },
         reorderableListState = reorderableListState,
         modifier = modifier
     )

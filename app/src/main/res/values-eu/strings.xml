@@ -669,6 +669,7 @@
     <string name="settings_sidebar_title">Alboko barra</string>
     <string name="settings_sidebar_summary_empty">Ez da ezer erakusten</string>
     <string name="settings_sidebar_preview">Aurrebista</string>
+    <string name="settings_sidebar_add_storage_summary">Biltegiratze edo zerbitzari bat gehitzeko lasterbidea</string>
     <string name="settings_root_strategy_title">Root edo Shizuku sarbidea modua</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Eragiketa %1$,d duzu abian eta root sarbide modua orain aldatzeak ustekabeko errorea sortu dezake. Ziur orain aldatu nahi duzula?</item>

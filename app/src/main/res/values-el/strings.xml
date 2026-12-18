@@ -726,6 +726,7 @@
     <string name="settings_sidebar_title">Πλευρική στήλη</string>
     <string name="settings_sidebar_summary_empty">Δεν εμφανίζεται τίποτα</string>
     <string name="settings_sidebar_preview">Προεπισκόπηση</string>
+    <string name="settings_sidebar_add_storage_summary">Συντόμευση για προσθήκη αποθηκευτικού χώρου ή διακομιστή</string>
     <string name="settings_root_strategy_title">Λειτουργία πρόσβασης ρίζας ή Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Έχετε %1$,d αρχείο σε εκτέλεση και αλλαγή της λειτουργίας πρόσβασης root μπορεί να προκαλέσει τώρα μη αναμενόμενο σφάλμα. Είστε βέβαιοι ότι θέλετε να την αλλάξετε;</item>

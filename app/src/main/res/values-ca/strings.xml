@@ -726,6 +726,7 @@
     <string name="settings_sidebar_title">Barra lateral</string>
     <string name="settings_sidebar_summary_empty">No es mostra res</string>
     <string name="settings_sidebar_preview">Previsualització</string>
+    <string name="settings_sidebar_add_storage_summary">Drecera per afegir un emmagatzematge o un servidor</string>
     <string name="settings_root_strategy_title">Mode d\'accés root o Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Hi ha %1$,d operació de fitxer executant-se ara mateix. Canviar el mode d\'accés root podria provocar un error inesperat. Esteu segur que voleu canviar-lo ara?</item>

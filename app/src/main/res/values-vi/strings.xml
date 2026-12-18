@@ -687,6 +687,7 @@
     <string name="settings_sidebar_title">Thanh bên</string>
     <string name="settings_sidebar_summary_empty">Không có gì được hiển thị</string>
     <string name="settings_sidebar_preview">Xem trước</string>
+    <string name="settings_sidebar_add_storage_summary">Lối tắt để thêm bộ nhớ hoặc máy chủ</string>
     <string name="settings_root_strategy_title">Chế độ truy cập root hoặc Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="other">Bạn có %1$,d thao tác với tệp đang chạy và việc thay đổi chế độ truy cập root ngay bây giờ có thể gây ra lỗi không mong đợi. Bạn có chắc bạn muốn thay đổi ngay không?</item>

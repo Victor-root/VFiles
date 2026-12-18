@@ -794,6 +794,7 @@
     <string name="settings_sidebar_title">Šoninė juosta</string>
     <string name="settings_sidebar_summary_empty">Nieko nerodoma</string>
     <string name="settings_sidebar_preview">Peržiūra</string>
+    <string name="settings_sidebar_add_storage_summary">Nuoroda saugyklai ar serveriui pridėti</string>
     <string name="settings_root_strategy_title">Root arba Shizuku prieigos režimas</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Vykdoma %1$,d failų operacija, todėl dabar pakeitus root prieigos režimą gali įvykti netikėta klaida. Ar tikrai norite jį keisti dabar?</item>

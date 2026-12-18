@@ -728,6 +728,7 @@
     <string name="settings_sidebar_title">Hliðarstika</string>
     <string name="settings_sidebar_summary_empty">Ekkert er sýnt</string>
     <string name="settings_sidebar_preview">Forskoðun</string>
+    <string name="settings_sidebar_add_storage_summary">Flýtileið til að bæta við geymslu eða þjóni</string>
     <string name="settings_root_strategy_title">Hamur kerfisstjóra- eða Shizuku-aðgangs</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Þú ert með %1$,d skráaaðgerð í gangi, ef skipt er núna yfir í rótaraðgangsham getur það valdið óvæntum villum. Ertu viss um að þú viljir skipta núna?</item>

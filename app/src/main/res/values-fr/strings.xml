@@ -775,6 +775,7 @@
     <string name="settings_sidebar_title">Barre latérale</string>
     <string name="settings_sidebar_summary_empty">Rien n\'est affiché</string>
     <string name="settings_sidebar_preview">Aperçu</string>
+    <string name="settings_sidebar_add_storage_summary">Raccourci pour ajouter un stockage ou un serveur</string>
     <string name="file_job_progress_title">Opérations en cours</string>
     <string name="settings_default_apps_title">Applications par défaut</string>
     <string name="settings_default_apps_summary">Choisir l\'app qui ouvre chaque type de fichier</string>

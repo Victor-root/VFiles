@@ -13,11 +13,14 @@ import me.zhanghai.android.files.storage.Storage
 import me.zhanghai.android.files.util.derivedStateFlow
 
 /**
- * The bookmarks, a standard directory or a storage, which are ordered freely among each other in
- * the drawer.
+ * The bookmarks, a standard directory, a storage or adding one, which are ordered freely among each
+ * other in the drawer.
  */
 sealed class SidebarEntry {
     abstract val key: String
+
+    /** What the entry is among, with a divider in the drawer between different ones. */
+    abstract val group: Group
 
     abstract val isShown: Boolean
 
@@ -28,6 +31,9 @@ sealed class SidebarEntry {
         override val key: String
             get() = "bookmarks"
 
+        override val group: Group
+            get() = Group.BOOKMARKS
+
         override fun getName(context: Context): String =
             context.getString(R.string.settings_bookmark_directories_title)
     }
@@ -35,6 +41,9 @@ sealed class SidebarEntry {
     class StandardDirectoryEntry(val standardDirectory: StandardDirectory) : SidebarEntry() {
         override val key: String
             get() = "standardDirectory:" + standardDirectory.key
+
+        override val group: Group
+            get() = Group.STANDARD_DIRECTORIES
 
         override val isShown: Boolean
             get() = standardDirectory.isEnabled
@@ -46,10 +55,30 @@ sealed class SidebarEntry {
         override val key: String
             get() = "storage:" + storage.id
 
+        override val group: Group
+            get() = Group.STORAGES
+
         override val isShown: Boolean
             get() = storage.isVisible
 
         override fun getName(context: Context): String = storage.getName(context)
+    }
+
+    data class AddStorageEntry(override val isShown: Boolean) : SidebarEntry() {
+        override val key: String
+            get() = "addStorage"
+
+        override val group: Group
+            get() = Group.STORAGES
+
+        override fun getName(context: Context): String =
+            context.getString(R.string.navigation_add_storage)
+    }
+
+    enum class Group {
+        BOOKMARKS,
+        STANDARD_DIRECTORIES,
+        STORAGES
     }
 }
 
@@ -57,7 +86,8 @@ sealed class SidebarEntry {
 object SidebarEntries {
     val flow: StateFlow<List<SidebarEntry>> = derivedStateFlow(
         Settings.SIDEBAR_BOOKMARKS_SHOWN.flow, Settings.STANDARD_DIRECTORY_SETTINGS.flow,
-        Settings.STANDARD_DIRECTORY_ORDER.flow, Settings.STORAGES.flow, Settings.SIDEBAR_ORDER.flow
+        Settings.STANDARD_DIRECTORY_ORDER.flow, Settings.STORAGES.flow,
+        Settings.SIDEBAR_ADD_STORAGE_SHOWN.flow, Settings.SIDEBAR_ORDER.flow
     ) { sidebarEntries }
 
     val value: List<SidebarEntry>
@@ -70,12 +100,14 @@ object SidebarEntries {
     }
 }
 
-// The bookmarks, the standard directories then the storages, until the user orders them.
+// The bookmarks, the standard directories, the storages then adding one, until the user orders
+// them.
 private val sidebarEntries: List<SidebarEntry>
     get() =
         (listOf(SidebarEntry.BookmarksEntry(Settings.SIDEBAR_BOOKMARKS_SHOWN.value)) +
             standardDirectories.map { SidebarEntry.StandardDirectoryEntry(it) } +
-            Settings.STORAGES.value.map { SidebarEntry.StorageEntry(it) })
+            Settings.STORAGES.value.map { SidebarEntry.StorageEntry(it) } +
+            SidebarEntry.AddStorageEntry(Settings.SIDEBAR_ADD_STORAGE_SHOWN.value))
             .sortedByOrder(Settings.SIDEBAR_ORDER.value) { it.key }
 
 /**

@@ -726,6 +726,7 @@
     <string name="settings_sidebar_title">Zijbalk</string>
     <string name="settings_sidebar_summary_empty">Er wordt niets weergegeven</string>
     <string name="settings_sidebar_preview">Voorbeeld</string>
+    <string name="settings_sidebar_add_storage_summary">Snelkoppeling om een opslag of server toe te voegen</string>
     <string name="settings_root_strategy_title">Root- of Shizuku-toegangsmodus</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Er wordt %1$,d bestandshandeling uitgevoerd. Als je nu de root-toegangsmodus aanpast, dan kan er een onverwachte fout optreden. Weet je zeker dat je wilt doorgaan?</item>

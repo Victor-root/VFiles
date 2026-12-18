@@ -796,6 +796,7 @@
     <string name="settings_sidebar_title">סרגל צד</string>
     <string name="settings_sidebar_summary_empty">לא מוצג דבר</string>
     <string name="settings_sidebar_preview">תצוגה מקדימה</string>
+    <string name="settings_sidebar_add_storage_summary">קיצור דרך להוספת אחסון או שרת</string>
     <string name="settings_root_strategy_title">מצב גישת שורש או Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">יש לך פעולה קובץ שרצה ושינוי מצב גישת שורש כעת עלול לגרום לשגיאה בלתי צפויה. האם בוודאות ברצונך לשנות זאת כעת?</item>

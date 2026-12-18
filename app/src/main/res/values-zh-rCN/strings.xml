@@ -692,6 +692,7 @@
     <string name="settings_sidebar_title">侧边栏</string>
     <string name="settings_sidebar_summary_empty">未显示任何内容</string>
     <string name="settings_sidebar_preview">预览</string>
+    <string name="settings_sidebar_add_storage_summary">添加存储空间或服务器的快捷方式</string>
     <string name="settings_root_strategy_title">Root 或 Shizuku 访问模式</string>
     <string-array name="settings_root_strategy_entries">
         <item>仅普通访问</item>

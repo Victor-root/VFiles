@@ -64,6 +64,8 @@
     <string name="pref_key_sidebar_order">key_sidebar_order</string>
     <string name="pref_key_sidebar_bookmarks_shown">key_sidebar_bookmarks_shown</string>
     <bool name="pref_default_value_sidebar_bookmarks_shown">true</bool>
+    <string name="pref_key_sidebar_add_storage_shown">key_sidebar_add_storage_shown</string>
+    <bool name="pref_default_value_sidebar_add_storage_shown">true</bool>
     <string name="pref_key_bookmark_directories">key_bookmark_directories</string>
     <string name="pref_key_storage_volume_customizations">key_storage_volume_customizations</string>
     <string name="pref_key_file_open_default_apps">key_file_open_default_apps</string>

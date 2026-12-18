@@ -865,6 +865,7 @@
     <string name="settings_sidebar_title">Sidebar</string>
     <string name="settings_sidebar_summary_empty">Nothing shown</string>
     <string name="settings_sidebar_preview">Preview</string>
+    <string name="settings_sidebar_add_storage_summary">Shortcut to add a storage or a server</string>
     <string name="settings_bookmark_directory_list_title" translatable="false">@string/settings_bookmark_directories_title</string>
     <string name="settings_bookmark_directory_list_empty" translatable="false">@string/settings_bookmark_directories_summary_empty</string>
     <string name="settings_bookmark_directory_list_add" translatable="false">@string/file_list_action_add_bookmark</string>

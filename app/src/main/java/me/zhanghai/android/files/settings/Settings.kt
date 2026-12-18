@@ -176,8 +176,8 @@ object Settings {
     val STANDARD_DIRECTORY_ORDER: Setting<List<String>> =
         ParcelValueSetting(R.string.pref_key_standard_directory_order, emptyList())
 
-    // The keys of the bookmarks, standard directories and storages in the order of the drawer
-    // chosen by the user, or empty for that order.
+    // The keys of the bookmarks, standard directories, storages and adding one in the order of the
+    // drawer chosen by the user, or empty for that order.
     val SIDEBAR_ORDER: Setting<List<String>> =
         ParcelValueSetting(R.string.pref_key_sidebar_order, emptyList())
 
@@ -185,6 +185,12 @@ object Settings {
         BooleanSetting(
             R.string.pref_key_sidebar_bookmarks_shown,
             R.bool.pref_default_value_sidebar_bookmarks_shown
+        )
+
+    val SIDEBAR_ADD_STORAGE_SHOWN: Setting<Boolean> =
+        BooleanSetting(
+            R.string.pref_key_sidebar_add_storage_shown,
+            R.bool.pref_default_value_sidebar_add_storage_shown
         )
 
     val BOOKMARK_DIRECTORIES: Setting<List<BookmarkDirectory>> =

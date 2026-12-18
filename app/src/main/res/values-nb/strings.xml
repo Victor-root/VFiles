@@ -726,6 +726,7 @@
     <string name="settings_sidebar_title">Sidepanel</string>
     <string name="settings_sidebar_summary_empty">Ingenting vises</string>
     <string name="settings_sidebar_preview">Forhåndsvisning</string>
+    <string name="settings_sidebar_add_storage_summary">Snarvei for å legge til lagring eller en server</string>
     <string name="settings_root_strategy_title">Tilgang som rot eller via Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">Du kjører %1$,d filoperasjon; å endre tilgangsmodusen nå kan føre til uventede feil. Er du sikker på at du vil endre den nå?</item>

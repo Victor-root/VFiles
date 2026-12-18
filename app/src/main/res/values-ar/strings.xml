@@ -866,6 +866,7 @@
     <string name="settings_sidebar_title">الشريط الجانبي</string>
     <string name="settings_sidebar_summary_empty">لا يُعرض شيء</string>
     <string name="settings_sidebar_preview">معاينة</string>
+    <string name="settings_sidebar_add_storage_summary">اختصار لإضافة مساحة تخزين أو خادم</string>
     <string name="settings_root_strategy_title">وضع الروت أو Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="zero">لديك %1$,d عملية ملف قيد التشغيل وقد يؤدي تغيير وضع الوصول إلى الجذر الآن إلى حدوث خطأ غير متوقع. هل أنت متأكد أنك تريد تغييره الآن؟</item>

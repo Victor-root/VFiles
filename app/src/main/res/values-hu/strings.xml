@@ -722,6 +722,7 @@
     <string name="settings_sidebar_title">Oldalsáv</string>
     <string name="settings_sidebar_summary_empty">Semmi sem jelenik meg</string>
     <string name="settings_sidebar_preview">Előnézet</string>
+    <string name="settings_sidebar_add_storage_summary">Parancsikon tárhely vagy kiszolgáló hozzáadásához</string>
     <string name="settings_root_strategy_title">Root vagy Shizuku hozzáférési mód</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="one">%1$,d fájlművelet fut, és a root hozzáférési mód átváltása váratlan hibát okozhat. Biztos, hogy most módosítja?</item>

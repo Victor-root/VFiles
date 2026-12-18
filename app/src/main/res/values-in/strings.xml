@@ -690,6 +690,7 @@
     <string name="settings_sidebar_title">Bilah sisi</string>
     <string name="settings_sidebar_summary_empty">Tidak ada yang ditampilkan</string>
     <string name="settings_sidebar_preview">Pratinjau</string>
+    <string name="settings_sidebar_add_storage_summary">Pintasan untuk menambahkan penyimpanan atau server</string>
     <string name="settings_root_strategy_title">Mode akses root atau Shizuku</string>
     <plurals name="settings_root_strategy_message_format">
         <item quantity="other">Anda memiliki %1$,d proses berkas yang sedang berjalan dan mengubah mode akses root sekarang bisa mengakibatkan kesalahan yang tidak terduga. Apakah Anda yakin ingin mengubahnya sekarang?</item>
