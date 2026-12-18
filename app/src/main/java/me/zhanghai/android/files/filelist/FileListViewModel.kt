@@ -217,7 +217,10 @@ class FileListViewModel : ViewModel() {
     var searchViewQuery = ""
 
     val breadcrumbFlow: StateFlow<BreadcrumbData?> =
-        combine(trail.filterNotNull(), NavigationRootMap.flow, ::createBreadcrumbData)
+        combine(
+            trail.filterNotNull(), NavigationRootMap.flow,
+            Settings.BREADCRUMB_KEEP_VISITED_SUBDIRECTORIES.flow, ::createBreadcrumbData
+        )
             .stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
     // The settings of the current path, held here since the shared preferences only keep weak
@@ -420,12 +423,18 @@ class FileListViewModel : ViewModel() {
 // the file system.
 private fun createBreadcrumbData(
     trailData: TrailData,
-    navigationRootMap: Map<Path, NavigationRoot>
+    navigationRootMap: Map<Path, NavigationRoot>,
+    keepVisitedSubdirectories: Boolean
 ): BreadcrumbData {
     val paths = mutableListOf<Path>()
     val nameProducers = mutableListOf<(Context) -> String>()
     var selectedIndex = trailData.currentIndex
-    for (path in trailData.trail) {
+    val trail = if (keepVisitedSubdirectories) {
+        trailData.trail
+    } else {
+        trailData.trail.subList(0, trailData.currentIndex + 1)
+    }
+    for (path in trail) {
         val navigationRoot = navigationRootMap[path]
         val itemCount = nameProducers.size
         if (navigationRoot != null && selectedIndex >= itemCount) {

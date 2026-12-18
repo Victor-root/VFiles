@@ -740,6 +740,8 @@
     <string name="settings_double_back_to_exit_title">Premir voltar duas vezes para sair</string>
     <string name="settings_edge_to_edge_title">Ecrã de margem a margem</string>
     <string name="settings_edge_to_edge_summary">O conteúdo desliza por trás das barras de estado e de navegação</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Manter as subpastas visitadas no caminho</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">As pastas deixadas ao subir permanecem no caminho</string>
     <string name="settings_file_name_ellipsize_title">Mostrar nome longo</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Elipse no início</item>

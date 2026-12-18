@@ -773,6 +773,8 @@
     <string name="settings_double_back_to_exit_title">Pro ukončení stisknout dvakrát Zpět</string>
     <string name="settings_edge_to_edge_title">Zobrazení od okraje k okraji</string>
     <string name="settings_edge_to_edge_summary">Obsah se posouvá pod stavovou a navigační lištou</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Ponechat navštívené podsložky v cestě</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Složky opuštěné při návratu nahoru zůstanou v cestě</string>
     <string name="settings_file_name_ellipsize_title">Způsob zobrazení dlouhého názvu souboru</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Zobrazit od konce</item>

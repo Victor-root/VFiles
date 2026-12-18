@@ -701,6 +701,8 @@
     <string name="settings_double_back_to_exit_title">برای خروج، دو بار دکمهٔ بازگشت را بزنید</string>
     <string name="settings_edge_to_edge_title">نمایش لبه‌به‌لبه</string>
     <string name="settings_edge_to_edge_summary">محتوا در پشت نوار وضعیت و نوار ناوبری پیمایش می‌شود</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">نگه داشتن زیرپوشه‌های بازدیدشده در مسیر</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">پوشه‌هایی که هنگام بازگشت به بالا ترک شده‌اند در مسیر می‌مانند</string>
     <string name="settings_file_name_ellipsize_title">نمایش نام پروندهٔ طولانی</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>پیچاندن ابتدا</item>

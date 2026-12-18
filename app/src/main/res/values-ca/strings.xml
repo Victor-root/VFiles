@@ -703,6 +703,8 @@
     <string name="settings_double_back_to_exit_title">Prem Enrere dues vegades per sortir</string>
     <string name="settings_edge_to_edge_title">Pantalla de vora a vora</string>
     <string name="settings_edge_to_edge_summary">El contingut es desplaça per sota de les barres d\'estat i de navegació</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Mantén les subcarpetes visitades al camí</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Les carpetes deixades en pujar es queden al camí</string>
     <string name="settings_file_name_ellipsize_title">Mostra el nom de fitxer llarg</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Escurça el principi</item>

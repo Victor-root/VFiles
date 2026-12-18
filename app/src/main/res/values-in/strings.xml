@@ -667,6 +667,8 @@
     <string name="settings_double_back_to_exit_title">Tekan kembali dua kali untuk keluar</string>
     <string name="settings_edge_to_edge_title">Tampilan layar penuh</string>
     <string name="settings_edge_to_edge_summary">Konten bergulir di belakang bilah status dan navigasi</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Pertahankan subfolder yang dikunjungi di jalur</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Folder yang ditinggalkan saat naik tetap ada di jalur</string>
     <string name="settings_file_name_ellipsize_title">Tampilkan nama berkas panjang</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Elipsis di awal</item>

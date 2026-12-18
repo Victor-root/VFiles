@@ -92,6 +92,12 @@ private fun SettingsScreen() {
                 icon = painterResource(R.drawable.fullscreen_icon_white_24dp)
             )
             FileNameEllipsizePreference()
+            SettingSwitchPreference(
+                Settings.BREADCRUMB_KEEP_VISITED_SUBDIRECTORIES,
+                stringResource(R.string.settings_breadcrumb_keep_visited_subdirectories_title),
+                stringResource(R.string.settings_breadcrumb_keep_visited_subdirectories_summary),
+                icon = painterResource(R.drawable.subdirectory_icon_white_24dp)
+            )
             PreferenceCategory(stringResource(R.string.settings_behavior_title))
             PathPreference(
                 Settings.FILE_LIST_DEFAULT_DIRECTORY,

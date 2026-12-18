@@ -669,6 +669,8 @@
     <string name="settings_double_back_to_exit_title">按兩次返回鍵退出</string>
     <string name="settings_edge_to_edge_title">邊到邊顯示</string>
     <string name="settings_edge_to_edge_summary">內容會在狀態列和導覽列後方捲動</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">在路徑中保留造訪過的子資料夾</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">返回上層時離開的資料夾仍保留在路徑中</string>
     <string name="settings_file_name_ellipsize_title">顯示長檔案名稱</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>省略開頭</item>

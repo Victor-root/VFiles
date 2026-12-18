@@ -737,6 +737,8 @@
     <string name="settings_double_back_to_exit_title">Apasă de două ori înapoi pentru a ieși</string>
     <string name="settings_edge_to_edge_title">Afișare pe tot ecranul</string>
     <string name="settings_edge_to_edge_summary">Conținutul derulează în spatele barelor de stare și de navigare</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Păstrează subfolderele vizitate în cale</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Folderele părăsite la urcare rămân în cale</string>
     <string name="settings_file_name_ellipsize_title">Arată numele lung al fișierului</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Elipsizează începutul</item>

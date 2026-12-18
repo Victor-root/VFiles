@@ -843,6 +843,8 @@
     <string name="settings_double_back_to_exit_title">اضغط رجوع مرتين للخروج</string>
     <string name="settings_edge_to_edge_title">العرض من الحافة إلى الحافة</string>
     <string name="settings_edge_to_edge_summary">يمر المحتوى خلف شريطي الحالة والتنقل</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">الاحتفاظ بالمجلدات الفرعية التي تمت زيارتها في المسار</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">تبقى المجلدات التي تُركت عند الصعود في المسار</string>
     <string name="settings_file_name_ellipsize_title">عرض اسم ملف طويل</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>قلل من البداية</item>

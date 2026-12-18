@@ -773,6 +773,8 @@
     <string name="settings_double_back_to_exit_title">יש ללחוץ פעמיים על חזרה כדי לצאת</string>
     <string name="settings_edge_to_edge_title">תצוגה מקצה לקצה</string>
     <string name="settings_edge_to_edge_summary">התוכן נגלל מאחורי שורת המצב וסרגל הניווט</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">שמירת תיקיות משנה שבוקרו בנתיב</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">תיקיות שנעזבו בעלייה נשארות בנתיב</string>
     <string name="settings_file_name_ellipsize_title">הצגת שם קובץ ארוך</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>התחלה אליפסית</item>

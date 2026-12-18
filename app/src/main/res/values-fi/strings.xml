@@ -645,6 +645,8 @@
     <string name="settings_double_back_to_exit_title">Poistu painamalla takaisin kahdesti</string>
     <string name="settings_edge_to_edge_title">Reunasta reunaan -näkymä</string>
     <string name="settings_edge_to_edge_summary">Sisältö vierii tila- ja navigointipalkkien alle</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Säilytä vieraillut alikansiot polussa</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Ylöspäin palattaessa poistutut kansiot jäävät polkuun</string>
     <string name="settings_file_name_ellipsize_title">Näytä pitkä tiedostonimi</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Lyhennä alusta</item>

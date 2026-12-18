@@ -703,6 +703,8 @@
     <string name="settings_double_back_to_exit_title">Twee keer op Terug drukken om af te sluiten</string>
     <string name="settings_edge_to_edge_title">Schermvullende weergave</string>
     <string name="settings_edge_to_edge_summary">Inhoud scrolt achter de status- en navigatiebalk</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Bezochte submappen in het pad behouden</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Mappen die u verlaat door omhoog te gaan, blijven in het pad</string>
     <string name="settings_file_name_ellipsize_title">Lange bestandsnamen tonen</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Ellips toevoegen aan begin van naam</item>

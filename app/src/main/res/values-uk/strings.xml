@@ -775,6 +775,8 @@
     <string name="settings_double_back_to_exit_title">Вихід подвійним натисканням «Назад»</string>
     <string name="settings_edge_to_edge_title">Відображення від краю до краю</string>
     <string name="settings_edge_to_edge_summary">Вміст прокручується під рядком стану та панеллю навігації</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Зберігати відвідані підпапки в шляху</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Папки, залишені під час переходу вгору, лишаються в шляху</string>
     <string name="settings_file_name_ellipsize_title">Відображати довгі назви файлів</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Еліпсувати початок</item>

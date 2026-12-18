@@ -703,6 +703,8 @@
     <string name="settings_double_back_to_exit_title">Zum Beenden zweimal „Zurück“ drücken</string>
     <string name="settings_edge_to_edge_title">Randlose Anzeige</string>
     <string name="settings_edge_to_edge_summary">Inhalte scrollen hinter Status- und Navigationsleiste</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Besuchte Unterordner im Pfad behalten</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Beim Zurückgehen verlassene Ordner bleiben im Pfad</string>
     <string name="settings_file_name_ellipsize_title">Langen Dateinamen anzeigen</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Den Anfang kürzen</item>

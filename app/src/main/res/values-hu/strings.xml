@@ -699,6 +699,8 @@
     <string name="settings_double_back_to_exit_title">Kilépés a Vissza gomb kétszeri megnyomásával</string>
     <string name="settings_edge_to_edge_title">Teljes képernyős megjelenítés</string>
     <string name="settings_edge_to_edge_summary">A tartalom az állapotsor és a navigációs sáv mögé is görgethető</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Meglátogatott almappák megtartása az útvonalban</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">A visszalépéskor elhagyott mappák az útvonalban maradnak</string>
     <string name="settings_file_name_ellipsize_title">Hosszú fájlnév megjelenítése</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Kipontozás az elején</item>

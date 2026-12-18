@@ -739,6 +739,8 @@
     <string name="settings_double_back_to_exit_title">Pressionar voltar duas vezes para sair</string>
     <string name="settings_edge_to_edge_title">Exibição de ponta a ponta</string>
     <string name="settings_edge_to_edge_summary">O conteúdo rola por trás das barras de status e de navegação</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Manter as subpastas visitadas no caminho</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">As pastas deixadas ao subir continuam no caminho</string>
     <string name="settings_file_name_ellipsize_title">Exibir nome de arquivo longo</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Elipsar o início</item>

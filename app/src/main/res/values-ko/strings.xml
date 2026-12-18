@@ -668,6 +668,8 @@
     <string name="settings_double_back_to_exit_title">뒤로를 두 번 눌러 종료</string>
     <string name="settings_edge_to_edge_title">엣지 투 엣지 화면</string>
     <string name="settings_edge_to_edge_summary">콘텐츠가 상태 표시줄과 탐색 표시줄 뒤로 스크롤됩니다</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">방문한 하위 폴더를 경로에 유지</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">상위로 이동할 때 떠난 폴더가 경로에 남습니다</string>
     <string name="settings_file_name_ellipsize_title">긴 파일 이름 표시</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>앞부분 생략</item>

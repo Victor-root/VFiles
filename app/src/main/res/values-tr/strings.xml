@@ -699,6 +699,8 @@
     <string name="settings_double_back_to_exit_title">Çıkmak için geri tuşuna iki kez basın</string>
     <string name="settings_edge_to_edge_title">Kenardan kenara ekran</string>
     <string name="settings_edge_to_edge_summary">İçerik, durum ve gezinme çubuklarının arkasından kayar</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Ziyaret edilen alt klasörleri yolda tut</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Yukarı çıkarken bırakılan klasörler yolda kalır</string>
     <string name="settings_file_name_ellipsize_title">Uzun dosya adı görüntüle</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Baştan kısalt</item>

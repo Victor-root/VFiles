@@ -775,6 +775,8 @@
     <string name="settings_double_back_to_exit_title">Выход двойным нажатием «Назад»</string>
     <string name="settings_edge_to_edge_title">Отображение от края до края</string>
     <string name="settings_edge_to_edge_summary">Содержимое прокручивается под строкой состояния и панелью навигации</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Сохранять посещённые подпапки в пути</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Папки, покинутые при переходе вверх, остаются в пути</string>
     <string name="settings_file_name_ellipsize_title">Отображать длинные имена файлов</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Многоточие в начале</item>

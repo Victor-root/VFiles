@@ -703,6 +703,8 @@
     <string name="settings_double_back_to_exit_title">Двукратно натискане на „Назад“ за изход</string>
     <string name="settings_edge_to_edge_title">Показване от край до край</string>
     <string name="settings_edge_to_edge_summary">Съдържанието се превърта под лентите за състояние и навигация</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Запазване на посетените подпапки в пътя</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Напуснатите при връщане нагоре папки остават в пътя</string>
     <string name="settings_file_name_ellipsize_title">Показване на дълги имена на файлове</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Многоточие в началото</item>

@@ -1,5 +1,10 @@
 # Changelog
 
+## 🚀 v2.1.0 (Unreleased)
+
+### ➕ Added
+- **An option to show only the path to the current folder,** without the subfolders left by going up.
+
 ## 🚀 v2.0.0 (2026-11-21)
 
 A full rewrite of the interface in Jetpack Compose, with a gallery, a music player, a video player and a PDF viewer built in, Shizuku support, and a smoother app on phones and Android TV alike.

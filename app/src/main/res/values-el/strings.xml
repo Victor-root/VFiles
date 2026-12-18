@@ -703,6 +703,8 @@
     <string name="settings_double_back_to_exit_title">Πατήστε Πίσω δύο φορές για έξοδο</string>
     <string name="settings_edge_to_edge_title">Προβολή από άκρη σε άκρη</string>
     <string name="settings_edge_to_edge_summary">Το περιεχόμενο κυλά πίσω από τις γραμμές κατάστασης και πλοήγησης</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Διατήρηση των υποφακέλων που επισκεφθήκατε στη διαδρομή</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Οι φάκελοι που αφήνονται κατά την επιστροφή μένουν στη διαδρομή</string>
     <string name="settings_file_name_ellipsize_title">Εμφάνιση μακροσκελούς ονόματος αρχείου</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Ελλειψομετρία στην αρχή</item>

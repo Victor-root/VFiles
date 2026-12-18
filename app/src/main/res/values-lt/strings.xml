@@ -771,6 +771,8 @@
     <string name="settings_double_back_to_exit_title">Paspausti „Atgal“ du kartus, kad išeitumėte</string>
     <string name="settings_edge_to_edge_title">Rodymas per visą ekraną</string>
     <string name="settings_edge_to_edge_summary">Turinys slenka po būsenos ir naršymo juostomis</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Palikti aplankytus poaplankius kelyje</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Grįžtant aukštyn palikti aplankai lieka kelyje</string>
     <string name="settings_file_name_ellipsize_title">Rodyti ilgą failo pavadinimą</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Elipsuok pradžią</item>

@@ -738,6 +738,8 @@
     <string name="settings_double_back_to_exit_title">Pulsar Atrás dos veces para salir</string>
     <string name="settings_edge_to_edge_title">Pantalla de borde a borde</string>
     <string name="settings_edge_to_edge_summary">El contenido se desplaza detrás de las barras de estado y de navegación</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Mantener las subcarpetas visitadas en la ruta</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Las carpetas dejadas al subir siguen en la ruta</string>
     <string name="settings_file_name_ellipsize_title">En nombres de archivo extensos</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Mostrar la última parte</item>

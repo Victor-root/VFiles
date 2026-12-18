@@ -149,6 +149,12 @@ object Settings {
             R.string.pref_key_edge_to_edge, R.bool.pref_default_value_edge_to_edge
         )
 
+    val BREADCRUMB_KEEP_VISITED_SUBDIRECTORIES: Setting<Boolean> =
+        BooleanSetting(
+            R.string.pref_key_breadcrumb_keep_visited_subdirectories,
+            R.bool.pref_default_value_breadcrumb_keep_visited_subdirectories
+        )
+
     val FILE_NAME_ELLIPSIZE: Setting<TextUtils.TruncateAt> =
         EnumSetting(
             R.string.pref_key_file_name_ellipsize, R.string.pref_default_value_file_name_ellipsize,

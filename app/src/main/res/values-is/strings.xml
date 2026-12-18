@@ -705,6 +705,8 @@
     <string name="settings_double_back_to_exit_title">Ýta tvisvar á Til baka til að hætta</string>
     <string name="settings_edge_to_edge_title">Birting út að jöðrum</string>
     <string name="settings_edge_to_edge_summary">Efni flettist á bak við stöðu- og leiðsagnarstikur</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Halda heimsóttum undirmöppum í slóðinni</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Möppur sem farið er úr upp á við haldast í slóðinni</string>
     <string name="settings_file_name_ellipsize_title">Birta löng skráaheiti</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Setja úrfellingarpunkta í byrjun</item>

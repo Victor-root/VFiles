@@ -752,6 +752,8 @@
     <string name="settings_double_back_to_exit_title">Appuyer deux fois sur retour pour quitter</string>
     <string name="settings_edge_to_edge_title">Affichage bord à bord</string>
     <string name="settings_edge_to_edge_summary">Le contenu défile derrière la barre d\'état et la barre de navigation</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Garder les sous-dossiers visités dans le chemin</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Les dossiers quittés en remontant restent dans le chemin</string>
     <string name="settings_file_name_ellipsize_title">Affichage du nom de fichier</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Tronquer le début</item>

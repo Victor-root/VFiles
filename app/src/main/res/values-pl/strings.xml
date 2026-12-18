@@ -773,6 +773,8 @@
     <string name="settings_double_back_to_exit_title">Naciśnij dwukrotnie Wstecz, aby wyjść</string>
     <string name="settings_edge_to_edge_title">Wyświetlanie od krawędzi do krawędzi</string>
     <string name="settings_edge_to_edge_summary">Treść przewija się pod paskiem stanu i paskiem nawigacji</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Zachowuj odwiedzone podfoldery w ścieżce</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Foldery opuszczone przy przejściu wyżej zostają w ścieżce</string>
     <string name="settings_file_name_ellipsize_title">Wyświetlanie długiej nazwy pliku</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Skrócona na początku</item>

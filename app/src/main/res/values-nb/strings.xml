@@ -703,6 +703,8 @@
     <string name="settings_double_back_to_exit_title">Trykk tilbake to ganger for å avslutte</string>
     <string name="settings_edge_to_edge_title">Kant-til-kant-visning</string>
     <string name="settings_edge_to_edge_summary">Innholdet rulles bak status- og navigasjonsfeltet</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Behold besøkte undermapper i banen</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Mapper du går ut av oppover blir værende i banen</string>
     <string name="settings_file_name_ellipsize_title">Visning av lange filnavn</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Ellipse i starten</item>

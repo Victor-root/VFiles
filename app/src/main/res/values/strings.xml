@@ -842,6 +842,8 @@
     <string name="settings_double_back_to_exit_title">Press back twice to exit</string>
     <string name="settings_edge_to_edge_title">Edge-to-edge display</string>
     <string name="settings_edge_to_edge_summary">Content scrolls behind the status and navigation bars</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Keep visited subfolders in the path</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Folders left by going up stay in the path</string>
     <string name="settings_file_name_ellipsize_title">Display long file name</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Ellipsize the beginning</item>

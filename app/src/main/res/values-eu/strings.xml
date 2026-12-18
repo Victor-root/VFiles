@@ -646,6 +646,8 @@
     <string name="settings_double_back_to_exit_title">Sakatu atzera bi aldiz irteteko</string>
     <string name="settings_edge_to_edge_title">Ertzetik ertzerako pantaila</string>
     <string name="settings_edge_to_edge_summary">Edukia egoera- eta nabigazio-barren atzetik korritzen da</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Mantendu bisitatutako azpikarpetak bidean</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Gora joatean utzitako karpetak bidean geratzen dira</string>
     <string name="settings_file_name_ellipsize_title">Fitxategi-izen luzeen bistaratzea</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Laburtu hasiera</item>

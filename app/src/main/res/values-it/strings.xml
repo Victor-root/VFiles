@@ -738,6 +738,8 @@
     <string name="settings_double_back_to_exit_title">Premi Indietro due volte per uscire</string>
     <string name="settings_edge_to_edge_title">Visualizzazione edge-to-edge</string>
     <string name="settings_edge_to_edge_summary">Il contenuto scorre dietro la barra di stato e la barra di navigazione</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">Mantieni le sottocartelle visitate nel percorso</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">Le cartelle lasciate risalendo restano nel percorso</string>
     <string name="settings_file_name_ellipsize_title">Mostra nomi file lunghi</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>Puntini all\'inizio</item>

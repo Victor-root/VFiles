@@ -668,6 +668,8 @@
     <string name="settings_double_back_to_exit_title">戻るを 2 回押して終了</string>
     <string name="settings_edge_to_edge_title">エッジツーエッジ表示</string>
     <string name="settings_edge_to_edge_summary">コンテンツがステータスバーとナビゲーションバーの背後までスクロールします</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_title">訪れたサブフォルダをパスに残す</string>
+    <string name="settings_breadcrumb_keep_visited_subdirectories_summary">上の階層に戻っても、離れたフォルダがパスに残ります</string>
     <string name="settings_file_name_ellipsize_title">長いファイル名の表示方法</string>
     <string-array name="settings_file_name_ellipsize_entries">
         <item>先頭を省略</item>
