@@ -7,7 +7,7 @@
 - **An option to show only the path to the current folder,** without the subfolders left by going up.
 
 ### 🔄 Changed
-- **One Sidebar setting for bookmarks, standard folders, storages and "Add storage":** show, hide and order them freely, storages on top included, with a live preview of the sidebar on tablets.
+- **One Sidebar setting for bookmarks, standard folders, storages and "Add storage":** show, hide and order them freely, storages on top included, with a live preview of the sidebar, next to the list on tablets and from the header on phones.
 
 ## 🚀 v2.0.0 (2026-11-21)
 

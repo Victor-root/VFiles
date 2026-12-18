@@ -5,11 +5,11 @@
 
 package me.zhanghai.android.files.settings
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -23,17 +23,21 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.focusProperties
@@ -48,12 +52,14 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.launch
 import kotlinx.parcelize.Parcelize
 import me.zhanghai.android.files.R
 import me.zhanghai.android.files.app.Destination
 import me.zhanghai.android.files.app.LocalNavigator
 import me.zhanghai.android.files.navigation.NAVIGATION_DRAWER_WIDTH
 import me.zhanghai.android.files.navigation.NavigationDrawerContent
+import me.zhanghai.android.files.navigation.NavigationModalDrawer
 import me.zhanghai.android.files.navigation.SidebarEntries
 import me.zhanghai.android.files.navigation.SidebarEntry
 import me.zhanghai.android.files.navigation.StandardDirectory
@@ -82,14 +88,35 @@ data object SidebarDestination : Destination {
 
 /**
  * The bookmarks, standard folders, storages and adding one of the sidebar, shown or hidden and in
- * any order, with the sidebar itself next to them where the screen is large enough.
+ * any order, with the sidebar itself next to them where the screen is large enough, or opening over
+ * them from the app bar otherwise.
  */
 @Composable
 private fun SidebarScreen() {
-    AppScaffold(title = stringResource(R.string.settings_sidebar_title)) { contentPadding ->
-        BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
-            val hasPreview = LocalConfiguration.current.smallestScreenWidthDp >= 600 &&
-                maxWidth >= PREVIEW_MIN_SCREEN_WIDTH
+    val configuration = LocalConfiguration.current
+    val hasPreview = configuration.smallestScreenWidthDp >= 600 &&
+        configuration.screenWidthDp.dp >= PREVIEW_MIN_SCREEN_WIDTH
+    val drawerState = rememberDrawerState(DrawerValue.Closed)
+    val coroutineScope = rememberCoroutineScope()
+    NavigationModalDrawer(
+        drawerState = drawerState,
+        drawerContent = { modifier, contentPadding -> SidebarContent(modifier, contentPadding) },
+        // Swiping from the edge would get in the way of dragging the entries.
+        gesturesEnabled = false
+    ) {
+        AppScaffold(
+            title = stringResource(R.string.settings_sidebar_title),
+            actions = {
+                if (!hasPreview) {
+                    IconButton(onClick = { coroutineScope.launch { drawerState.open() } }) {
+                        Icon(
+                            painter = painterResource(R.drawable.sidebar_icon_white_24dp),
+                            contentDescription = stringResource(R.string.settings_sidebar_preview)
+                        )
+                    }
+                }
+            }
+        ) { contentPadding ->
             if (hasPreview) {
                 val layoutDirection = LocalLayoutDirection.current
                 Row(modifier = Modifier.fillMaxSize()) {
@@ -116,6 +143,7 @@ private fun SidebarScreen() {
             }
         }
     }
+    BackHandler(enabled = drawerState.isOpen) { coroutineScope.launch { drawerState.close() } }
 }
 
 @Composable
@@ -349,10 +377,27 @@ private fun setStandardDirectoryEnabled(standardDirectory: StandardDirectory, is
     Settings.STANDARD_DIRECTORY_SETTINGS.putValue(settingsList)
 }
 
-/** The sidebar as it is, which can't be used, in a frame. */
+/** The sidebar as it is, which can't be used, on the default folder where the app opens. */
+@Composable
+private fun SidebarContent(modifier: Modifier, contentPadding: PaddingValues) {
+    val defaultDirectory by Settings.FILE_LIST_DEFAULT_DIRECTORY.flow.collectAsState()
+    NavigationDrawerContent(
+        currentPath = defaultDirectory,
+        onNavigateTo = {},
+        onNavigateToRoot = {},
+        onCloseDrawer = {},
+        subtitleKey = null,
+        focusCheckedItemRequest = 0,
+        isShown = true,
+        modifier = modifier,
+        contentPadding = contentPadding,
+        isReadOnly = true
+    )
+}
+
+/** The sidebar in a frame. */
 @Composable
 private fun SidebarPreview(modifier: Modifier = Modifier) {
-    val defaultDirectory by Settings.FILE_LIST_DEFAULT_DIRECTORY.flow.collectAsState()
     Column(
         modifier = modifier
             .width(NAVIGATION_DRAWER_WIDTH + PREVIEW_PADDING * 2)
@@ -372,18 +417,7 @@ private fun SidebarPreview(modifier: Modifier = Modifier) {
             shape = PREVIEW_SHAPE,
             color = MaterialTheme.colorScheme.surface
         ) {
-            // On the default folder, where the app opens.
-            NavigationDrawerContent(
-                currentPath = defaultDirectory,
-                onNavigateTo = {},
-                onNavigateToRoot = {},
-                onCloseDrawer = {},
-                subtitleKey = null,
-                focusCheckedItemRequest = 0,
-                isShown = true,
-                modifier = Modifier.fillMaxSize(),
-                isReadOnly = true
-            )
+            SidebarContent(Modifier.fillMaxSize(), PaddingValues())
         }
     }
 }
